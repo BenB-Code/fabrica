@@ -1,0 +1,7409 @@
+{
+ "genere": "2026-11-27T17:22:13.155Z",
+ "planDeCoupeY_cm": 50.6237,
+ "origine_cm": [
+  -7.6623,
+  0,
+  -2.917
+ ],
+ "total": {
+  "structures": 204,
+  "sommets": 454708,
+  "triangles": 847085,
+  "octets": 16876644
+ },
+ "structures": [
+  {
+   "id": "calcaneus",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Calcaneusr"
+    }
+   ],
+   "sommets": 2912,
+   "triangles": 5792,
+   "min": [
+    -0.0254,
+    0.0115,
+    -0.0623
+   ],
+   "max": [
+    0.0216,
+    0.0624,
+    0.0133
+   ],
+   "centre": [
+    -0.0012,
+    0.0392,
+    -0.0259
+   ],
+   "aire_m2": 0.009532,
+   "volume_m3": 0.00005955,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "cuboid-bone",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Cuboid_boner"
+    }
+   ],
+   "sommets": 2004,
+   "triangles": 3992,
+   "min": [
+    -0.0351,
+    0.0291,
+    0.0058
+   ],
+   "max": [
+    -0.0032,
+    0.0591,
+    0.0397
+   ],
+   "centre": [
+    -0.02,
+    0.0432,
+    0.0211
+   ],
+   "aire_m2": 0.003111,
+   "volume_m3": 0.0000129,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "distal-phalanx-of-fifth-finger-of-foot",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Distal_phalanx_of_fifth_finger_of_footr"
+    }
+   ],
+   "sommets": 120,
+   "triangles": 236,
+   "min": [
+    -0.0698,
+    0.0092,
+    0.1148
+   ],
+   "max": [
+    -0.0619,
+    0.0148,
+    0.1257
+   ],
+   "centre": [
+    -0.0663,
+    0.0118,
+    0.1197
+   ],
+   "aire_m2": 0.000175,
+   "volume_m3": 1.526e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "distal-phalanx-of-first-finger-of-foot",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Distal_phalanx_of_first_finger_of_footr"
+    }
+   ],
+   "sommets": 936,
+   "triangles": 1864,
+   "min": [
+    -0.0138,
+    0.0101,
+    0.1369
+   ],
+   "max": [
+    0.007,
+    0.0213,
+    0.1637
+   ],
+   "centre": [
+    -0.0046,
+    0.0144,
+    0.1489
+   ],
+   "aire_m2": 0.000993,
+   "volume_m3": 0.000001989,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "distal-phalanx-of-fourth-finger-of-foot",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Distal_phalanx_of_fourth_finger_of_footr"
+    }
+   ],
+   "sommets": 141,
+   "triangles": 278,
+   "min": [
+    -0.0599,
+    0.0092,
+    0.1329
+   ],
+   "max": [
+    -0.0512,
+    0.0166,
+    0.1446
+   ],
+   "centre": [
+    -0.056,
+    0.0123,
+    0.1379
+   ],
+   "aire_m2": 0.000232,
+   "volume_m3": 2.393e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "distal-phalanx-of-second-finger-of-foot",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Distal_phalanx_of_second_finger_of_footr"
+    }
+   ],
+   "sommets": 120,
+   "triangles": 236,
+   "min": [
+    -0.0323,
+    0.0095,
+    0.1528
+   ],
+   "max": [
+    -0.0221,
+    0.017,
+    0.1665
+   ],
+   "centre": [
+    -0.0273,
+    0.0128,
+    0.1591
+   ],
+   "aire_m2": 0.000296,
+   "volume_m3": 3.305e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "distal-phalanx-of-third-finger-of-foot",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Distal_phalanx_of_third_finger_of_footr"
+    }
+   ],
+   "sommets": 161,
+   "triangles": 318,
+   "min": [
+    -0.0466,
+    0.0095,
+    0.1474
+   ],
+   "max": [
+    -0.0378,
+    0.0156,
+    0.1594
+   ],
+   "centre": [
+    -0.0426,
+    0.0122,
+    0.1527
+   ],
+   "aire_m2": 0.00022,
+   "volume_m3": 2.173e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "femur",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Femurr"
+    }
+   ],
+   "sommets": 12071,
+   "triangles": 23650,
+   "min": [
+    -0.0391,
+    0.4301,
+    -0.0298
+   ],
+   "max": [
+    0.0443,
+    0.5062,
+    0.0341
+   ],
+   "centre": [
+    0.0007,
+    0.4658,
+    0.0045
+   ],
+   "aire_m2": 0.018976,
+   "volume_m3": 0.0001724,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 4,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "fibula",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Fibular"
+    }
+   ],
+   "sommets": 10114,
+   "triangles": 20224,
+   "min": [
+    -0.0481,
+    0.0553,
+    -0.0304
+   ],
+   "max": [
+    -0.0122,
+    0.4177,
+    0.0024
+   ],
+   "centre": [
+    -0.0286,
+    0.2382,
+    -0.0172
+   ],
+   "aire_m2": 0.017187,
+   "volume_m3": 0.00005902,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "fifth-metatarsal-bone",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Fifth_metatarsal_boner"
+    }
+   ],
+   "sommets": 1792,
+   "triangles": 3576,
+   "min": [
+    -0.0612,
+    0.0099,
+    0.0151
+   ],
+   "max": [
+    -0.0243,
+    0.0411,
+    0.0888
+   ],
+   "centre": [
+    -0.0424,
+    0.0252,
+    0.0519
+   ],
+   "aire_m2": 0.003113,
+   "volume_m3": 0.0000085,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "first-metatarsal-bone",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "First_metatarsal_boner"
+    }
+   ],
+   "sommets": 2178,
+   "triangles": 4352,
+   "min": [
+    -0.0054,
+    0.0149,
+    0.05
+   ],
+   "max": [
+    0.0162,
+    0.0595,
+    0.1134
+   ],
+   "centre": [
+    0.005,
+    0.0364,
+    0.0812
+   ],
+   "aire_m2": 0.004196,
+   "volume_m3": 0.00001483,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "fourth-metatarsal-bone",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Fourth_metatarsal_boner"
+    }
+   ],
+   "sommets": 1690,
+   "triangles": 3336,
+   "min": [
+    -0.0475,
+    0.0126,
+    0.033
+   ],
+   "max": [
+    -0.0178,
+    0.0491,
+    0.1014
+   ],
+   "centre": [
+    -0.0339,
+    0.0319,
+    0.0649
+   ],
+   "aire_m2": 0.002582,
+   "volume_m3": 0.000006061,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "intermediate-cuneiform-bone",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Intermediate_cuneiform_boner"
+    }
+   ],
+   "sommets": 921,
+   "triangles": 1776,
+   "min": [
+    -0.0167,
+    0.0468,
+    0.029
+   ],
+   "max": [
+    0.0024,
+    0.0706,
+    0.0519
+   ],
+   "centre": [
+    -0.0065,
+    0.0597,
+    0.0403
+   ],
+   "aire_m2": 0.001233,
+   "volume_m3": 0.000003075,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "lateral-cuneiform-bone",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Lateral_cuneiform_boner"
+    }
+   ],
+   "sommets": 1300,
+   "triangles": 2552,
+   "min": [
+    -0.0289,
+    0.0403,
+    0.023
+   ],
+   "max": [
+    -0.0047,
+    0.0669,
+    0.0494
+   ],
+   "centre": [
+    -0.0164,
+    0.0536,
+    0.0361
+   ],
+   "aire_m2": 0.001647,
+   "volume_m3": 0.000004575,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "medial-cuneiform-bone",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Medial_cuneiform_boner"
+    }
+   ],
+   "sommets": 1996,
+   "triangles": 3968,
+   "min": [
+    -0.0064,
+    0.0356,
+    0.0283
+   ],
+   "max": [
+    0.0184,
+    0.0676,
+    0.0611
+   ],
+   "centre": [
+    0.0066,
+    0.0519,
+    0.0452
+   ],
+   "aire_m2": 0.002569,
+   "volume_m3": 0.000008996,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "middle-phalanx-of-fifth-finger-of-foot",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Middle_phalanx_of_fifth_finger_of_footr"
+    }
+   ],
+   "sommets": 110,
+   "triangles": 216,
+   "min": [
+    -0.0688,
+    0.0096,
+    0.1089
+   ],
+   "max": [
+    -0.0602,
+    0.0162,
+    0.1167
+   ],
+   "centre": [
+    -0.0645,
+    0.0124,
+    0.1128
+   ],
+   "aire_m2": 0.000185,
+   "volume_m3": 2.047e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "middle-phalanx-of-fourth-finger-of-foot",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Middle_phalanx_of_fourth_finger_of_footr"
+    }
+   ],
+   "sommets": 226,
+   "triangles": 448,
+   "min": [
+    -0.0588,
+    0.0098,
+    0.1215
+   ],
+   "max": [
+    -0.0477,
+    0.0182,
+    0.1355
+   ],
+   "centre": [
+    -0.0534,
+    0.014,
+    0.1276
+   ],
+   "aire_m2": 0.00034,
+   "volume_m3": 3.946e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "middle-phalanx-of-second-finger-of-foot",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Middle_phalanx_of_second_finger_of_footr"
+    }
+   ],
+   "sommets": 193,
+   "triangles": 382,
+   "min": [
+    -0.0305,
+    0.0118,
+    0.1381
+   ],
+   "max": [
+    -0.0182,
+    0.0209,
+    0.1557
+   ],
+   "centre": [
+    -0.0245,
+    0.0157,
+    0.146
+   ],
+   "aire_m2": 0.000428,
+   "volume_m3": 5.474e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "middle-phalanx-of-third-finger-of-foot",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Middle_phalanx_of_third_finger_of_footr"
+    }
+   ],
+   "sommets": 202,
+   "triangles": 400,
+   "min": [
+    -0.045,
+    0.011,
+    0.1326
+   ],
+   "max": [
+    -0.0339,
+    0.0193,
+    0.15
+   ],
+   "centre": [
+    -0.0395,
+    0.0145,
+    0.1405
+   ],
+   "aire_m2": 0.000396,
+   "volume_m3": 4.665e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "navicular-bone",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Navicular_boner"
+    }
+   ],
+   "sommets": 1502,
+   "triangles": 2928,
+   "min": [
+    -0.0168,
+    0.0492,
+    0.0141
+   ],
+   "max": [
+    0.0239,
+    0.0759,
+    0.038
+   ],
+   "centre": [
+    0.0034,
+    0.0619,
+    0.0253
+   ],
+   "aire_m2": 0.002601,
+   "volume_m3": 0.00000881,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "patella",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Patellar"
+    }
+   ],
+   "sommets": 2210,
+   "triangles": 4416,
+   "min": [
+    -0.0292,
+    0.4237,
+    0.0254
+   ],
+   "max": [
+    0.0138,
+    0.4645,
+    0.0478
+   ],
+   "centre": [
+    -0.0079,
+    0.4448,
+    0.0374
+   ],
+   "aire_m2": 0.003359,
+   "volume_m3": 0.00001298,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "proximal-phalanx-of-fifth-finger-of-foot",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Proximal_phalanx_of_fifth_finger_of_footr"
+    }
+   ],
+   "sommets": 260,
+   "triangles": 516,
+   "min": [
+    -0.068,
+    0.0097,
+    0.0842
+   ],
+   "max": [
+    -0.0497,
+    0.0201,
+    0.111
+   ],
+   "centre": [
+    -0.0591,
+    0.0145,
+    0.0966
+   ],
+   "aire_m2": 0.000751,
+   "volume_m3": 0.000001127,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "proximal-phalanx-of-first-finger-of-foot",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Proximal_phalanx_of_first_finger_of_footr"
+    }
+   ],
+   "sommets": 1070,
+   "triangles": 2128,
+   "min": [
+    -0.0104,
+    0.0113,
+    0.1094
+   ],
+   "max": [
+    0.0157,
+    0.0291,
+    0.1434
+   ],
+   "centre": [
+    0.0025,
+    0.019,
+    0.1242
+   ],
+   "aire_m2": 0.001827,
+   "volume_m3": 0.000004753,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "proximal-phalanx-of-fourth-finger-of-foot",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Proximal_phalanx_of_fourth_finger_of_footr"
+    }
+   ],
+   "sommets": 232,
+   "triangles": 460,
+   "min": [
+    -0.0556,
+    0.01,
+    0.0976
+   ],
+   "max": [
+    -0.0375,
+    0.0237,
+    0.1236
+   ],
+   "centre": [
+    -0.0472,
+    0.0174,
+    0.109
+   ],
+   "aire_m2": 0.000721,
+   "volume_m3": 0.000001022,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "proximal-phalanx-of-second-finger-of-foot",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Proximal_phalanx_of_second_finger_of_footr"
+    }
+   ],
+   "sommets": 215,
+   "triangles": 426,
+   "min": [
+    -0.0278,
+    0.013,
+    0.1116
+   ],
+   "max": [
+    -0.01,
+    0.026,
+    0.141
+   ],
+   "centre": [
+    -0.0197,
+    0.0199,
+    0.1246
+   ],
+   "aire_m2": 0.000873,
+   "volume_m3": 0.000001364,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "proximal-phalanx-of-third-finger-of-foot",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Proximal_phalanx_of_third_finger_of_footr"
+    }
+   ],
+   "sommets": 232,
+   "triangles": 460,
+   "min": [
+    -0.0422,
+    0.0122,
+    0.1053
+   ],
+   "max": [
+    -0.0258,
+    0.0241,
+    0.1355
+   ],
+   "centre": [
+    -0.0338,
+    0.0179,
+    0.119
+   ],
+   "aire_m2": 0.000783,
+   "volume_m3": 0.000001129,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "second-metatarsal-bone",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Second_metatarsal_boner"
+    }
+   ],
+   "sommets": 1417,
+   "triangles": 2760,
+   "min": [
+    -0.0214,
+    0.0138,
+    0.0439
+   ],
+   "max": [
+    -0.0041,
+    0.0634,
+    0.114
+   ],
+   "centre": [
+    -0.0134,
+    0.0404,
+    0.0775
+   ],
+   "aire_m2": 0.00276,
+   "volume_m3": 0.000006129,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "sesamoid-bones-of-foot",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Sesamoid_bones_of_footr"
+    }
+   ],
+   "sommets": 149,
+   "triangles": 290,
+   "min": [
+    -0.0038,
+    0.0106,
+    0.0928
+   ],
+   "max": [
+    0.0136,
+    0.0187,
+    0.1064
+   ],
+   "centre": [
+    0.0037,
+    0.0147,
+    0.0998
+   ],
+   "aire_m2": 0.000478,
+   "volume_m3": 5.569e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "talus",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Talusr"
+    }
+   ],
+   "sommets": 2710,
+   "triangles": 5400,
+   "min": [
+    -0.0191,
+    0.05,
+    -0.0368
+   ],
+   "max": [
+    0.0226,
+    0.0851,
+    0.0218
+   ],
+   "centre": [
+    0.0031,
+    0.0678,
+    -0.0072
+   ],
+   "aire_m2": 0.006406,
+   "volume_m3": 0.00003227,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "third-metatarsal-bone",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Third_metatarsal_boner"
+    }
+   ],
+   "sommets": 1645,
+   "triangles": 3256,
+   "min": [
+    -0.0355,
+    0.0136,
+    0.0428
+   ],
+   "max": [
+    -0.0126,
+    0.0578,
+    0.1104
+   ],
+   "centre": [
+    -0.0253,
+    0.0367,
+    0.0742
+   ],
+   "aire_m2": 0.002682,
+   "volume_m3": 0.000006157,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "tibia",
+   "categorie": "os",
+   "sources": [
+    {
+     "fichier": "SkeletalSystem100.fbx",
+     "objet": "Tibiar"
+    }
+   ],
+   "sommets": 13362,
+   "triangles": 26720,
+   "min": [
+    -0.039,
+    0.0754,
+    -0.0337
+   ],
+   "max": [
+    0.039,
+    0.4331,
+    0.0337
+   ],
+   "centre": [
+    -0.001,
+    0.2781,
+    0.0018
+   ],
+   "aire_m2": 0.041788,
+   "volume_m3": 0.0003159,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "anterior-cruciate-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Anterior_cruciate_ligamentr"
+    }
+   ],
+   "sommets": 420,
+   "triangles": 1576,
+   "min": [
+    -0.0115,
+    0.4268,
+    -0.0171
+   ],
+   "max": [
+    0.0097,
+    0.4566,
+    0.0075
+   ],
+   "centre": [
+    -0.0007,
+    0.4413,
+    -0.0083
+   ],
+   "aire_m2": 0.001691,
+   "volume_m3": 0.000001863,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 1182,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "anterior-ligament-of-fibular-head",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Anterior_ligament_of_fibular_headr"
+    }
+   ],
+   "sommets": 298,
+   "triangles": 416,
+   "min": [
+    -0.0429,
+    0.3939,
+    -0.0056
+   ],
+   "max": [
+    -0.0281,
+    0.4138,
+    0.0051
+   ],
+   "centre": [
+    -0.036,
+    0.4034,
+    0.0007
+   ],
+   "aire_m2": 0.000373,
+   "volume_m3": 8.593e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "anterior-meniscotibial-ligament-lateral-meniscus",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Anterior_meniscotibial_ligament_(Lateral_meniscus)r"
+    }
+   ],
+   "sommets": 126,
+   "triangles": 248,
+   "min": [
+    -0.0035,
+    0.4289,
+    -0.0046
+   ],
+   "max": [
+    0.0027,
+    0.4319,
+    0.0067
+   ],
+   "centre": [
+    -0.0004,
+    0.4304,
+    0.0013
+   ],
+   "aire_m2": 0.000134,
+   "volume_m3": 2.884e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "anterior-meniscotibial-ligament-medial-meniscus",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Anterior_meniscotibial_ligament_(Medial_meniscus)r"
+    }
+   ],
+   "sommets": 350,
+   "triangles": 512,
+   "min": [
+    0.0059,
+    0.4298,
+    0.0042
+   ],
+   "max": [
+    0.0159,
+    0.4343,
+    0.0114
+   ],
+   "centre": [
+    0.0108,
+    0.4322,
+    0.008
+   ],
+   "aire_m2": 0.000151,
+   "volume_m3": 3.333e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "anterior-talocalcaneal-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Anterior_talocalcaneal_ligamentr"
+    }
+   ],
+   "sommets": 296,
+   "triangles": 416,
+   "min": [
+    -0.0161,
+    0.0539,
+    -0.0068
+   ],
+   "max": [
+    -0.0084,
+    0.0693,
+    0.0112
+   ],
+   "centre": [
+    -0.0125,
+    0.0623,
+    0.0024
+   ],
+   "aire_m2": 0.000403,
+   "volume_m3": 9.449e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "anterior-talofibular-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Anterior_talofibular_ligamentr"
+    }
+   ],
+   "sommets": 337,
+   "triangles": 512,
+   "min": [
+    -0.0249,
+    0.0604,
+    -0.0116
+   ],
+   "max": [
+    -0.014,
+    0.0715,
+    -0.0041
+   ],
+   "centre": [
+    -0.0197,
+    0.0648,
+    -0.0073
+   ],
+   "aire_m2": 0.000225,
+   "volume_m3": 5.168e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "anterior-tibiofibular-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Anterior_tibiofibular_ligamentr"
+    }
+   ],
+   "sommets": 619,
+   "triangles": 992,
+   "min": [
+    -0.03,
+    0.0738,
+    -0.0123
+   ],
+   "max": [
+    -0.0201,
+    0.1003,
+    0.004
+   ],
+   "centre": [
+    -0.0267,
+    0.0889,
+    -0.0032
+   ],
+   "aire_m2": 0.000729,
+   "volume_m3": 1.725e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "arcuate-popliteal-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Arcuate_popliteal_ligamentr"
+    }
+   ],
+   "sommets": 3076,
+   "triangles": 5152,
+   "min": [
+    -0.0397,
+    0.4075,
+    -0.0307
+   ],
+   "max": [
+    0.0068,
+    0.4789,
+    -0.0087
+   ],
+   "centre": [
+    -0.0212,
+    0.4388,
+    -0.0221
+   ],
+   "aire_m2": 0.002499,
+   "volume_m3": 5.902e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "articular-capsule-of-knee-joint",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Articular_capsule_of_knee_jointr"
+    }
+   ],
+   "sommets": 6318,
+   "triangles": 11776,
+   "min": [
+    -0.0384,
+    0.4126,
+    -0.0345
+   ],
+   "max": [
+    0.0403,
+    0.4983,
+    0.0413
+   ],
+   "centre": [
+    0.0011,
+    0.4483,
+    0.0013
+   ],
+   "aire_m2": 0.008728,
+   "volume_m3": 0.0001015,
+   "aretesOuvertes": 808,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "articular-capsule-of-superior-tibiofibular-joint",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Articular_capsule_of_superior_tibiofibular_jointr"
+    }
+   ],
+   "sommets": 1344,
+   "triangles": 2240,
+   "min": [
+    -0.0428,
+    0.3923,
+    -0.0208
+   ],
+   "max": [
+    -0.0205,
+    0.4191,
+    0.0047
+   ],
+   "centre": [
+    -0.0324,
+    0.4056,
+    -0.0084
+   ],
+   "aire_m2": 0.001087,
+   "volume_m3": 2.503e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "calcaneocuboid-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Calcaneocuboid_ligamentr"
+    }
+   ],
+   "sommets": 113,
+   "triangles": 128,
+   "min": [
+    -0.0207,
+    0.057,
+    0.0073
+   ],
+   "max": [
+    -0.0121,
+    0.0588,
+    0.0147
+   ],
+   "centre": [
+    -0.0163,
+    0.0579,
+    0.0108
+   ],
+   "aire_m2": 0.000087,
+   "volume_m3": 1.87e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "calcaneofibular-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Calcaneofibular_ligamentr"
+    }
+   ],
+   "sommets": 342,
+   "triangles": 512,
+   "min": [
+    -0.028,
+    0.0529,
+    -0.0326
+   ],
+   "max": [
+    -0.01,
+    0.0657,
+    -0.0264
+   ],
+   "centre": [
+    -0.0198,
+    0.0588,
+    -0.0301
+   ],
+   "aire_m2": 0.000287,
+   "volume_m3": 6.529e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "calcaneonavicular-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Calcaneonavicular_ligamentr"
+    }
+   ],
+   "sommets": 266,
+   "triangles": 384,
+   "min": [
+    -0.0164,
+    0.0558,
+    0.0077
+   ],
+   "max": [
+    -0.0067,
+    0.0641,
+    0.0195
+   ],
+   "centre": [
+    -0.0121,
+    0.0598,
+    0.0126
+   ],
+   "aire_m2": 0.000174,
+   "volume_m3": 3.874e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "deep-part-of-tibial-collateral-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Deep_part_of_tibial_collateral_ligamentr"
+    }
+   ],
+   "sommets": 729,
+   "triangles": 1024,
+   "min": [
+    0.0098,
+    0.3916,
+    -0.0098
+   ],
+   "max": [
+    0.0437,
+    0.4544,
+    0.016
+   ],
+   "centre": [
+    0.0316,
+    0.4199,
+    0.0017
+   ],
+   "aire_m2": 0.00124,
+   "volume_m3": 2.947e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "fibular-collateral-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Fibular_collateral_ligamentr"
+    }
+   ],
+   "sommets": 780,
+   "triangles": 1280,
+   "min": [
+    -0.0436,
+    0.4073,
+    -0.0146
+   ],
+   "max": [
+    -0.0349,
+    0.4598,
+    -0.0064
+   ],
+   "centre": [
+    -0.0403,
+    0.4314,
+    -0.0113
+   ],
+   "aire_m2": 0.000559,
+   "volume_m3": 1.263e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "infrapatellar-fat-pad",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Infrapatellar_fat_padr"
+    }
+   ],
+   "sommets": 386,
+   "triangles": 768,
+   "min": [
+    -0.01,
+    0.4238,
+    0.0049
+   ],
+   "max": [
+    0.0017,
+    0.4405,
+    0.0286
+   ],
+   "centre": [
+    -0.0039,
+    0.4333,
+    0.0208
+   ],
+   "aire_m2": 0.00053,
+   "volume_m3": 6.41e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "interosseous-membrane-of-leg",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Interosseous_membrane_of_legr"
+    }
+   ],
+   "sommets": 6321,
+   "triangles": 12642,
+   "min": [
+    -0.0339,
+    0.1032,
+    -0.0132
+   ],
+   "max": [
+    -0.0113,
+    0.3959,
+    0.0081
+   ],
+   "centre": [
+    -0.022,
+    0.264,
+    -0.004
+   ],
+   "aire_m2": 0.010291,
+   "volume_m3": 0.000009102,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "lateral-meniscus",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Lateral_meniscusr"
+    }
+   ],
+   "sommets": 1101,
+   "triangles": 1872,
+   "min": [
+    -0.0334,
+    0.4244,
+    -0.0194
+   ],
+   "max": [
+    0.0003,
+    0.4396,
+    0.0191
+   ],
+   "centre": [
+    -0.0202,
+    0.4315,
+    0.0005
+   ],
+   "aire_m2": 0.002077,
+   "volume_m3": 0.000002341,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "lateral-talocalcaneal-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Lateral_talocalcaneal_ligamentr"
+    }
+   ],
+   "sommets": 556,
+   "triangles": 896,
+   "min": [
+    -0.0187,
+    0.0452,
+    -0.0309
+   ],
+   "max": [
+    -0.0152,
+    0.0581,
+    -0.0149
+   ],
+   "centre": [
+    -0.0171,
+    0.0512,
+    -0.0236
+   ],
+   "aire_m2": 0.00021,
+   "volume_m3": 4.729e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "long-plantar-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Long_plantar_ligamentr"
+    }
+   ],
+   "sommets": 7593,
+   "triangles": 13944,
+   "min": [
+    -0.0386,
+    0.0193,
+    -0.0379
+   ],
+   "max": [
+    0.012,
+    0.0445,
+    0.0617
+   ],
+   "centre": [
+    -0.0099,
+    0.0296,
+    0.0143
+   ],
+   "aire_m2": 0.005623,
+   "volume_m3": 0.000004296,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "medial-meniscus",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Medial_meniscusr"
+    }
+   ],
+   "sommets": 2521,
+   "triangles": 4544,
+   "min": [
+    0.0095,
+    0.4193,
+    -0.0321
+   ],
+   "max": [
+    0.035,
+    0.4341,
+    0.0126
+   ],
+   "centre": [
+    0.0251,
+    0.4264,
+    -0.0118
+   ],
+   "aire_m2": 0.001652,
+   "volume_m3": 0.000001808,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "medial-talocalcaneal-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Medial_talocalcaneal_ligamentr"
+    }
+   ],
+   "sommets": 357,
+   "triangles": 544,
+   "min": [
+    0.0176,
+    0.0518,
+    -0.0235
+   ],
+   "max": [
+    0.0223,
+    0.0625,
+    -0.009
+   ],
+   "centre": [
+    0.02,
+    0.0566,
+    -0.0162
+   ],
+   "aire_m2": 0.000211,
+   "volume_m3": 4.787e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "meniscopatellar-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Meniscopatellar_ligamentr"
+    }
+   ],
+   "sommets": 1468,
+   "triangles": 2432,
+   "min": [
+    -0.0288,
+    0.4311,
+    0.0104
+   ],
+   "max": [
+    0.0179,
+    0.4439,
+    0.0395
+   ],
+   "centre": [
+    -0.0056,
+    0.437,
+    0.0275
+   ],
+   "aire_m2": 0.000602,
+   "volume_m3": 1.357e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "oblique-popliteal-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Oblique_popliteal_ligamentr"
+    }
+   ],
+   "sommets": 3278,
+   "triangles": 5888,
+   "min": [
+    -0.0207,
+    0.4111,
+    -0.0359
+   ],
+   "max": [
+    0.0227,
+    0.4821,
+    -0.0059
+   ],
+   "centre": [
+    0.0033,
+    0.4436,
+    -0.023
+   ],
+   "aire_m2": 0.001945,
+   "volume_m3": 4.635e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "plantar-calcaneocuboid-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Plantar_calcaneocuboid_ligamentr"
+    }
+   ],
+   "sommets": 363,
+   "triangles": 544,
+   "min": [
+    -0.0201,
+    0.0279,
+    -0.0025
+   ],
+   "max": [
+    -0.003,
+    0.0338,
+    0.0121
+   ],
+   "centre": [
+    -0.0108,
+    0.0301,
+    0.0049
+   ],
+   "aire_m2": 0.000254,
+   "volume_m3": 5.715e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "plantar-calcaneonavicular-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Plantar_calcaneonavicular_ligamentr"
+    }
+   ],
+   "sommets": 337,
+   "triangles": 512,
+   "min": [
+    0.0052,
+    0.0493,
+    -0.001
+   ],
+   "max": [
+    0.0146,
+    0.0536,
+    0.0199
+   ],
+   "centre": [
+    0.0098,
+    0.0519,
+    0.01
+   ],
+   "aire_m2": 0.000258,
+   "volume_m3": 5.882e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "popliteofibular-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Popliteofibular_ligamentr"
+    }
+   ],
+   "sommets": 450,
+   "triangles": 896,
+   "min": [
+    -0.0412,
+    0.4076,
+    -0.034
+   ],
+   "max": [
+    -0.0138,
+    0.4376,
+    -0.0192
+   ],
+   "centre": [
+    -0.0288,
+    0.425,
+    -0.0284
+   ],
+   "aire_m2": 0.000974,
+   "volume_m3": 2.3e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "posterior-cruciate-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Posterior_cruciate_ligamentr"
+    }
+   ],
+   "sommets": 396,
+   "triangles": 788,
+   "min": [
+    -0.0079,
+    0.4143,
+    -0.0257
+   ],
+   "max": [
+    0.0154,
+    0.4522,
+    -0.0071
+   ],
+   "centre": [
+    0.0032,
+    0.4349,
+    -0.0162
+   ],
+   "aire_m2": 0.000979,
+   "volume_m3": 0.000001198,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "posterior-ligament-of-fibular-head",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Posterior_ligament_of_fibular_headr"
+    }
+   ],
+   "sommets": 456,
+   "triangles": 704,
+   "min": [
+    -0.04,
+    0.3969,
+    -0.0212
+   ],
+   "max": [
+    -0.0197,
+    0.4186,
+    -0.0098
+   ],
+   "centre": [
+    -0.0272,
+    0.4086,
+    -0.017
+   ],
+   "aire_m2": 0.000421,
+   "volume_m3": 9.683e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "posterior-meniscotibial-ligament-lateral-meniscus",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Posterior_meniscotibial_ligament_(Lateral_meniscus)r"
+    }
+   ],
+   "sommets": 98,
+   "triangles": 192,
+   "min": [
+    -0.0105,
+    0.4299,
+    -0.0128
+   ],
+   "max": [
+    0.0004,
+    0.4338,
+    -0.0048
+   ],
+   "centre": [
+    -0.0047,
+    0.4319,
+    -0.0092
+   ],
+   "aire_m2": 0.000143,
+   "volume_m3": 3.105e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "posterior-meniscotibial-ligament-medial-meniscus",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Posterior_meniscotibial_ligament_(Medial_meniscus)r"
+    }
+   ],
+   "sommets": 154,
+   "triangles": 304,
+   "min": [
+    0.002,
+    0.4232,
+    -0.0299
+   ],
+   "max": [
+    0.0155,
+    0.4324,
+    -0.0098
+   ],
+   "centre": [
+    0.0086,
+    0.4274,
+    -0.0196
+   ],
+   "aire_m2": 0.000386,
+   "volume_m3": 8.607e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "posterior-talocalcaneal-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Posterior_talocalcaneal_ligamentr"
+    }
+   ],
+   "sommets": 237,
+   "triangles": 320,
+   "min": [
+    0.0109,
+    0.0462,
+    -0.0341
+   ],
+   "max": [
+    0.0195,
+    0.0605,
+    -0.025
+   ],
+   "centre": [
+    0.0155,
+    0.0527,
+    -0.0294
+   ],
+   "aire_m2": 0.000171,
+   "volume_m3": 3.747e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "posterior-talofibular-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Posterior_talofibular_ligamentr"
+    }
+   ],
+   "sommets": 329,
+   "triangles": 512,
+   "min": [
+    -0.0266,
+    0.0602,
+    -0.0304
+   ],
+   "max": [
+    -0.0088,
+    0.0693,
+    -0.0243
+   ],
+   "centre": [
+    -0.0191,
+    0.0649,
+    -0.0277
+   ],
+   "aire_m2": 0.000246,
+   "volume_m3": 5.598e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "posterior-tibiofibular-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Posterior_tibiofibular_ligamentr"
+    }
+   ],
+   "sommets": 624,
+   "triangles": 992,
+   "min": [
+    -0.0206,
+    0.0835,
+    -0.0324
+   ],
+   "max": [
+    -0.0043,
+    0.1039,
+    -0.025
+   ],
+   "centre": [
+    -0.0142,
+    0.0923,
+    -0.03
+   ],
+   "aire_m2": 0.000474,
+   "volume_m3": 1.091e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "posterior-tibiotalar-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Posterior_tibiotalar_ligamentr"
+    }
+   ],
+   "sommets": 174,
+   "triangles": 224,
+   "min": [
+    0.0205,
+    0.0668,
+    -0.0175
+   ],
+   "max": [
+    0.0244,
+    0.0806,
+    -0.0039
+   ],
+   "centre": [
+    0.0222,
+    0.0734,
+    -0.0102
+   ],
+   "aire_m2": 0.000209,
+   "volume_m3": 4.713e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "superficial-part-of-tibial-collateral-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Superficial_part_of_tibial_collateral_ligamentr"
+    }
+   ],
+   "sommets": 1224,
+   "triangles": 1984,
+   "min": [
+    0.0115,
+    0.3926,
+    -0.0062
+   ],
+   "max": [
+    0.0444,
+    0.4545,
+    0.0163
+   ],
+   "centre": [
+    0.0333,
+    0.4202,
+    0.0052
+   ],
+   "aire_m2": 0.001261,
+   "volume_m3": 3.078e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "talocalcaneal-interosseous-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Talocalcaneal_interosseous_ligamentr"
+    }
+   ],
+   "sommets": 216,
+   "triangles": 424,
+   "min": [
+    -0.0082,
+    0.0489,
+    -0.0131
+   ],
+   "max": [
+    0.0128,
+    0.0621,
+    -0.0017
+   ],
+   "centre": [
+    0.0033,
+    0.056,
+    -0.0088
+   ],
+   "aire_m2": 0.000419,
+   "volume_m3": 9.268e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "talonavicular-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Talonavicular_ligamentr"
+    }
+   ],
+   "sommets": 366,
+   "triangles": 544,
+   "min": [
+    -0.0035,
+    0.0703,
+    0.0146
+   ],
+   "max": [
+    0.0112,
+    0.0785,
+    0.0258
+   ],
+   "centre": [
+    0.0037,
+    0.0759,
+    0.0208
+   ],
+   "aire_m2": 0.000317,
+   "volume_m3": 7.316e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "tibiocalcaneal-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Tibiocalcaneal_ligamentr"
+    }
+   ],
+   "sommets": 561,
+   "triangles": 896,
+   "min": [
+    0.017,
+    0.0538,
+    -0.0111
+   ],
+   "max": [
+    0.0263,
+    0.0813,
+    0.0024
+   ],
+   "centre": [
+    0.0211,
+    0.0671,
+    -0.0046
+   ],
+   "aire_m2": 0.000487,
+   "volume_m3": 1.127e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "tibionavicular-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Tibionavicular_ligamentr"
+    }
+   ],
+   "sommets": 621,
+   "triangles": 928,
+   "min": [
+    0.0163,
+    0.0567,
+    -0.0026
+   ],
+   "max": [
+    0.0226,
+    0.0861,
+    0.011
+   ],
+   "centre": [
+    0.0201,
+    0.0703,
+    0.0035
+   ],
+   "aire_m2": 0.000652,
+   "volume_m3": 1.504e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "transverse-ligament-of-knee",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Transverse_ligament_of_kneer"
+    }
+   ],
+   "sommets": 1087,
+   "triangles": 1724,
+   "min": [
+    -0.0082,
+    0.4284,
+    0.0063
+   ],
+   "max": [
+    0.0203,
+    0.4344,
+    0.0186
+   ],
+   "centre": [
+    0.0057,
+    0.4321,
+    0.0129
+   ],
+   "aire_m2": 0.000755,
+   "volume_m3": 1.597e-7,
+   "aretesOuvertes": 6,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "transverse-tibiofibular-ligament",
+   "categorie": "articulation",
+   "sources": [
+    {
+     "fichier": "Joints100.fbx",
+     "objet": "Transverse_tibiofibular_ligamentr"
+    }
+   ],
+   "sommets": 296,
+   "triangles": 416,
+   "min": [
+    -0.019,
+    0.0821,
+    -0.0297
+   ],
+   "max": [
+    0.0202,
+    0.088,
+    -0.0194
+   ],
+   "centre": [
+    0.0011,
+    0.0841,
+    -0.0261
+   ],
+   "aire_m2": 0.000307,
+   "volume_m3": 6.612e-8,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "extensor-digitorum-longus",
+   "categorie": "muscle",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Extensor_digitorum_longusr"
+    }
+   ],
+   "sommets": 7102,
+   "triangles": 12704,
+   "min": [
+    -0.0429,
+    0.0907,
+    -0.0161
+   ],
+   "max": [
+    -0.0107,
+    0.4187,
+    0.0168
+   ],
+   "centre": [
+    -0.033,
+    0.273,
+    -0.003
+   ],
+   "aire_m2": 0.012329,
+   "volume_m3": 0.00003097,
+   "aretesOuvertes": 48,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.264
+  },
+  {
+   "id": "extensor-hallucis-longus",
+   "categorie": "muscle",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Extensor_hallucis_longusr"
+    }
+   ],
+   "sommets": 5357,
+   "triangles": 9448,
+   "min": [
+    -0.0349,
+    0.0239,
+    -0.0123
+   ],
+   "max": [
+    0.0077,
+    0.3041,
+    0.1292
+   ],
+   "centre": [
+    -0.0163,
+    0.1612,
+    0.0149
+   ],
+   "aire_m2": 0.006542,
+   "volume_m3": 0.000008181,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.744
+  },
+  {
+   "id": "fibularis-brevis-muscle",
+   "categorie": "muscle",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Fibularis_brevis_muscler"
+    }
+   ],
+   "sommets": 7517,
+   "triangles": 13784,
+   "min": [
+    -0.0428,
+    0.0259,
+    -0.0363
+   ],
+   "max": [
+    -0.0144,
+    0.2947,
+    0.0184
+   ],
+   "centre": [
+    -0.03,
+    0.167,
+    -0.022
+   ],
+   "aire_m2": 0.00973,
+   "volume_m3": 0.00001735,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.617
+  },
+  {
+   "id": "fibularis-longus-muscle",
+   "categorie": "muscle",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Fibularis_longus_muscler"
+    }
+   ],
+   "sommets": 12111,
+   "triangles": 22088,
+   "min": [
+    -0.0583,
+    0.029,
+    -0.0345
+   ],
+   "max": [
+    0.0002,
+    0.4079,
+    0.0549
+   ],
+   "centre": [
+    -0.0408,
+    0.2526,
+    -0.0178
+   ],
+   "aire_m2": 0.01761,
+   "volume_m3": 0.00006439,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.396
+  },
+  {
+   "id": "fibularis-tertius-muscle",
+   "categorie": "muscle",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Fibularis_tertius_muscler"
+    }
+   ],
+   "sommets": 1408,
+   "triangles": 2344,
+   "min": [
+    -0.0415,
+    0.0325,
+    -0.0124
+   ],
+   "max": [
+    -0.0161,
+    0.1552,
+    0.0429
+   ],
+   "centre": [
+    -0.026,
+    0.0923,
+    0.0103
+   ],
+   "aire_m2": 0.001679,
+   "volume_m3": 0.000001275,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.677
+  },
+  {
+   "id": "flexor-digitorum-longus",
+   "categorie": "muscle",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Flexor_digitorum_longusr"
+    }
+   ],
+   "sommets": 14588,
+   "triangles": 27344,
+   "min": [
+    -0.0665,
+    0.0079,
+    -0.0355
+   ],
+   "max": [
+    0.0278,
+    0.3514,
+    0.1575
+   ],
+   "centre": [
+    -0.0019,
+    0.1453,
+    0.0109
+   ],
+   "aire_m2": 0.019655,
+   "volume_m3": 0.00004647,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.576
+  },
+  {
+   "id": "flexor-hallucis-longus",
+   "categorie": "muscle",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Flexor_hallucis_longusr"
+    }
+   ],
+   "sommets": 12436,
+   "triangles": 23512,
+   "min": [
+    -0.0382,
+    0.0086,
+    -0.0381
+   ],
+   "max": [
+    0.0183,
+    0.326,
+    0.1466
+   ],
+   "centre": [
+    -0.0135,
+    0.1722,
+    -0.0112
+   ],
+   "aire_m2": 0.017364,
+   "volume_m3": 0.00005211,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.404
+  },
+  {
+   "id": "lateral-head-of-gastrocnemius",
+   "categorie": "muscle",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Lateral_head_of_gastrocnemiusr"
+    }
+   ],
+   "sommets": 10209,
+   "triangles": 19632,
+   "min": [
+    -0.0578,
+    0.2203,
+    -0.0771
+   ],
+   "max": [
+    -0.0039,
+    0.4892,
+    0.0006
+   ],
+   "centre": [
+    -0.0295,
+    0.3583,
+    -0.0499
+   ],
+   "aire_m2": 0.032001,
+   "volume_m3": 0.0002074,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.124
+  },
+  {
+   "id": "medial-head-of-gastrocnemius",
+   "categorie": "muscle",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Medial_head_of_gastrocnemiusr"
+    }
+   ],
+   "sommets": 13523,
+   "triangles": 25848,
+   "min": [
+    -0.0093,
+    0.2065,
+    -0.0748
+   ],
+   "max": [
+    0.0416,
+    0.5061,
+    0.0109
+   ],
+   "centre": [
+    0.0172,
+    0.3475,
+    -0.0411
+   ],
+   "aire_m2": 0.04012,
+   "volume_m3": 0.0003098,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 6,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.09
+  },
+  {
+   "id": "plantaris-muscle",
+   "categorie": "muscle",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Plantaris_muscler"
+    }
+   ],
+   "sommets": 9839,
+   "triangles": 18630,
+   "min": [
+    -0.0279,
+    0.0282,
+    -0.056
+   ],
+   "max": [
+    0.0268,
+    0.5062,
+    0.0234
+   ],
+   "centre": [
+    -0.0043,
+    0.3514,
+    -0.0329
+   ],
+   "aire_m2": 0.013314,
+   "volume_m3": 0.00003045,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.597
+  },
+  {
+   "id": "popliteus-muscle",
+   "categorie": "muscle",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Popliteus_muscler"
+    }
+   ],
+   "sommets": 2449,
+   "triangles": 4528,
+   "min": [
+    -0.0403,
+    0.3402,
+    -0.0333
+   ],
+   "max": [
+    0.0187,
+    0.4649,
+    0.0029
+   ],
+   "centre": [
+    -0.0082,
+    0.3995,
+    -0.0204
+   ],
+   "aire_m2": 0.006917,
+   "volume_m3": 0.00002111,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.206
+  },
+  {
+   "id": "soleus-muscle",
+   "categorie": "muscle",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Soleus_muscler"
+    }
+   ],
+   "sommets": 14440,
+   "triangles": 27096,
+   "min": [
+    -0.0521,
+    0.1338,
+    -0.0497
+   ],
+   "max": [
+    0.0329,
+    0.4094,
+    0.0051
+   ],
+   "centre": [
+    -0.0089,
+    0.2802,
+    -0.03
+   ],
+   "aire_m2": 0.04337,
+   "volume_m3": 0.0003069,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.049
+  },
+  {
+   "id": "tibialis-anterior-muscle",
+   "categorie": "muscle",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Tibialis_anterior_muscler"
+    }
+   ],
+   "sommets": 8084,
+   "triangles": 14104,
+   "min": [
+    -0.0408,
+    0.0424,
+    -0.0056
+   ],
+   "max": [
+    0.0199,
+    0.411,
+    0.0675
+   ],
+   "centre": [
+    -0.019,
+    0.2612,
+    0.0153
+   ],
+   "aire_m2": 0.022881,
+   "volume_m3": 0.0001029,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.217
+  },
+  {
+   "id": "tibialis-posterior-muscle",
+   "categorie": "muscle",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Tibialis_posterior_muscler"
+    }
+   ],
+   "sommets": 13018,
+   "triangles": 22104,
+   "min": [
+    -0.0312,
+    0.0389,
+    -0.0287
+   ],
+   "max": [
+    0.0275,
+    0.3825,
+    0.0524
+   ],
+   "centre": [
+    -0.0078,
+    0.2237,
+    -0.0056
+   ],
+   "aire_m2": 0.017506,
+   "volume_m3": 0.00005212,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 2,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.387
+  },
+  {
+   "id": "gracilis-muscle",
+   "categorie": "muscle-cuisse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Gracilis_muscler"
+    }
+   ],
+   "sommets": 2418,
+   "triangles": 3830,
+   "min": [
+    0.0139,
+    0.3435,
+    -0.0188
+   ],
+   "max": [
+    0.0552,
+    0.5062,
+    0.0173
+   ],
+   "centre": [
+    0.0396,
+    0.4376,
+    -0.0009
+   ],
+   "aire_m2": 0.005659,
+   "volume_m3": 0.000009898,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 5,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.427
+  },
+  {
+   "id": "iliotibial-tract",
+   "categorie": "muscle-cuisse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Iliotibial_tractr"
+    }
+   ],
+   "sommets": 4184,
+   "triangles": 8044,
+   "min": [
+    -0.0543,
+    0.3924,
+    0.0002
+   ],
+   "max": [
+    -0.0131,
+    0.5062,
+    0.0333
+   ],
+   "centre": [
+    -0.0373,
+    0.4464,
+    0.0167
+   ],
+   "aire_m2": 0.008203,
+   "volume_m3": 0.000008231,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 1
+  },
+  {
+   "id": "long-head-of-biceps-femoris",
+   "categorie": "muscle-cuisse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Long_head_of_biceps_femorisr"
+    }
+   ],
+   "sommets": 4049,
+   "triangles": 6524,
+   "min": [
+    -0.0516,
+    0.3949,
+    -0.0337
+   ],
+   "max": [
+    -0.01,
+    0.5062,
+    -0.0028
+   ],
+   "centre": [
+    -0.0392,
+    0.4609,
+    -0.021
+   ],
+   "aire_m2": 0.007089,
+   "volume_m3": 0.00001564,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 5,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.448
+  },
+  {
+   "id": "rectus-femoris-muscle",
+   "categorie": "muscle-cuisse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Rectus_femoris_muscler"
+    }
+   ],
+   "sommets": 5267,
+   "triangles": 9128,
+   "min": [
+    -0.0281,
+    0.3705,
+    0.0276
+   ],
+   "max": [
+    0.0095,
+    0.5062,
+    0.0589
+   ],
+   "centre": [
+    -0.01,
+    0.4463,
+    0.038
+   ],
+   "aire_m2": 0.007971,
+   "volume_m3": 0.00001087,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 2,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.786
+  },
+  {
+   "id": "sartorius-muscle",
+   "categorie": "muscle-cuisse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Sartorius_muscler"
+    }
+   ],
+   "sommets": 2708,
+   "triangles": 4464,
+   "min": [
+    0.0038,
+    0.3489,
+    -0.0033
+   ],
+   "max": [
+    0.0539,
+    0.5062,
+    0.0292
+   ],
+   "centre": [
+    0.0352,
+    0.4366,
+    0.0135
+   ],
+   "aire_m2": 0.006802,
+   "volume_m3": 0.00001169,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 4,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.519
+  },
+  {
+   "id": "semimembranosus-muscle",
+   "categorie": "muscle-cuisse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Semimembranosus_muscler"
+    }
+   ],
+   "sommets": 5729,
+   "triangles": 10176,
+   "min": [
+    0.002,
+    0.3855,
+    -0.0396
+   ],
+   "max": [
+    0.0497,
+    0.5062,
+    0.015
+   ],
+   "centre": [
+    0.0316,
+    0.4653,
+    -0.0162
+   ],
+   "aire_m2": 0.010932,
+   "volume_m3": 0.00004557,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 4,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.301
+  },
+  {
+   "id": "semitendinosus-muscle",
+   "categorie": "muscle-cuisse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Semitendinosus_muscler"
+    }
+   ],
+   "sommets": 3129,
+   "triangles": 5316,
+   "min": [
+    0.0144,
+    0.3516,
+    -0.0428
+   ],
+   "max": [
+    0.0422,
+    0.5062,
+    0.0117
+   ],
+   "centre": [
+    0.0309,
+    0.4294,
+    -0.0208
+   ],
+   "aire_m2": 0.005026,
+   "volume_m3": 0.00000817,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.644
+  },
+  {
+   "id": "short-head-of-biceps-femoris",
+   "categorie": "muscle-cuisse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Short_head_of_biceps_femorisr"
+    }
+   ],
+   "sommets": 2488,
+   "triangles": 4242,
+   "min": [
+    -0.0468,
+    0.4033,
+    -0.0268
+   ],
+   "max": [
+    -0.0164,
+    0.5062,
+    0.0049
+   ],
+   "centre": [
+    -0.0368,
+    0.4667,
+    -0.0133
+   ],
+   "aire_m2": 0.005468,
+   "volume_m3": 0.00001601,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 4,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.193
+  },
+  {
+   "id": "vastus-intermedius-muscle",
+   "categorie": "muscle-cuisse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Vastus_intermedius_muscler"
+    }
+   ],
+   "sommets": 3916,
+   "triangles": 6636,
+   "min": [
+    -0.0317,
+    0.3986,
+    0.0251
+   ],
+   "max": [
+    0,
+    0.5062,
+    0.0507
+   ],
+   "centre": [
+    -0.0147,
+    0.4635,
+    0.0343
+   ],
+   "aire_m2": 0.005819,
+   "volume_m3": 0.000008696,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 6,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.8
+  },
+  {
+   "id": "vastus-lateralis-muscle",
+   "categorie": "muscle-cuisse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Vastus_lateralis_muscler"
+    }
+   ],
+   "sommets": 4005,
+   "triangles": 6864,
+   "min": [
+    -0.052,
+    0.3838,
+    0.0057
+   ],
+   "max": [
+    -0.0084,
+    0.5062,
+    0.0537
+   ],
+   "centre": [
+    -0.0321,
+    0.4727,
+    0.0314
+   ],
+   "aire_m2": 0.006864,
+   "volume_m3": 0.0000216,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 10,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.415
+  },
+  {
+   "id": "vastus-medialis-muscle",
+   "categorie": "muscle-cuisse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Vastus_medialis_muscler"
+    }
+   ],
+   "sommets": 4042,
+   "triangles": 7068,
+   "min": [
+    -0.0133,
+    0.3852,
+    0.0098
+   ],
+   "max": [
+    0.0427,
+    0.5062,
+    0.0585
+   ],
+   "centre": [
+    0.012,
+    0.4727,
+    0.0332
+   ],
+   "aire_m2": 0.010128,
+   "volume_m3": 0.00004456,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 6,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true,
+   "partTendineuse": 0.288
+  },
+  {
+   "id": "calcaneal-tendon",
+   "categorie": "tendon",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Calcaneal_tendonr"
+    }
+   ],
+   "sommets": 10035,
+   "triangles": 17504,
+   "min": [
+    -0.0387,
+    0.0252,
+    -0.0629
+   ],
+   "max": [
+    0.0242,
+    0.2453,
+    -0.0359
+   ],
+   "centre": [
+    0,
+    0.1487,
+    -0.0482
+   ],
+   "aire_m2": 0.013308,
+   "volume_m3": 0.00002397,
+   "aretesOuvertes": 6,
+   "aretesNonVariete": 9,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "tendon-of-extensor-digitorum-longus",
+   "categorie": "tendon",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Tendon_of_extensor_digitorum_longusr"
+    }
+   ],
+   "sommets": 2640,
+   "triangles": 5184,
+   "min": [
+    -0.0676,
+    0.0128,
+    0.011
+   ],
+   "max": [
+    -0.0105,
+    0.0949,
+    0.1555
+   ],
+   "centre": [
+    -0.0283,
+    0.0487,
+    0.0741
+   ],
+   "aire_m2": 0.007669,
+   "volume_m3": 0.000004259,
+   "aretesOuvertes": 96,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "anserine-bursa",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Anserine_bursar"
+    }
+   ],
+   "sommets": 610,
+   "triangles": 1216,
+   "min": [
+    0.0149,
+    0.3654,
+    -0.0025
+   ],
+   "max": [
+    0.0289,
+    0.3934,
+    0.0147
+   ],
+   "centre": [
+    0.0219,
+    0.3797,
+    0.0062
+   ],
+   "aire_m2": 0.000958,
+   "volume_m3": 8.266e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "common-tendon-sheath-of-fibularis-muscles",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Common_tendon_sheath_of_fibularis_musclesr"
+    }
+   ],
+   "sommets": 770,
+   "triangles": 1536,
+   "min": [
+    -0.0275,
+    0.0406,
+    -0.0345
+   ],
+   "max": [
+    -0.0142,
+    0.0834,
+    -0.0103
+   ],
+   "centre": [
+    -0.0205,
+    0.0617,
+    -0.0258
+   ],
+   "aire_m2": 0.001178,
+   "volume_m3": 0.000001917,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "deep-infrapatellar-bursa",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Deep_infrapatellar_bursar"
+    }
+   ],
+   "sommets": 498,
+   "triangles": 992,
+   "min": [
+    -0.0184,
+    0.4075,
+    0.031
+   ],
+   "max": [
+    -0.0011,
+    0.424,
+    0.0356
+   ],
+   "centre": [
+    -0.0098,
+    0.4161,
+    0.0331
+   ],
+   "aire_m2": 0.000531,
+   "volume_m3": 4.4e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "inferior-subtendinous-bursa-of-biceps-femoris-muscle",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Inferior_subtendinous_bursa_of_biceps_femoris_muscler"
+    }
+   ],
+   "sommets": 498,
+   "triangles": 992,
+   "min": [
+    -0.0488,
+    0.3985,
+    -0.0244
+   ],
+   "max": [
+    -0.0387,
+    0.4153,
+    -0.01
+   ],
+   "centre": [
+    -0.0435,
+    0.4061,
+    -0.019
+   ],
+   "aire_m2": 0.000442,
+   "volume_m3": 3.503e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "lateral-subtendinous-bursa-of-gastrocnemius-muscle",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Lateral_subtendinous_bursa_of_gastrocnemius_muscler"
+    }
+   ],
+   "sommets": 498,
+   "triangles": 992,
+   "min": [
+    -0.0365,
+    0.466,
+    -0.0185
+   ],
+   "max": [
+    -0.0212,
+    0.4834,
+    -0.0032
+   ],
+   "centre": [
+    -0.0293,
+    0.4751,
+    -0.0108
+   ],
+   "aire_m2": 0.000549,
+   "volume_m3": 2.459e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "medial-subtendinous-bursa-of-gastrocnemius-muscle",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Medial_subtendinous_bursa_of_gastrocnemius_muscler"
+    }
+   ],
+   "sommets": 434,
+   "triangles": 864,
+   "min": [
+    0.0081,
+    0.4792,
+    -0.0061
+   ],
+   "max": [
+    0.0239,
+    0.4978,
+    0.002
+   ],
+   "centre": [
+    0.0151,
+    0.4873,
+    -0.0018
+   ],
+   "aire_m2": 0.000472,
+   "volume_m3": 3.779e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "plantar-tendon-sheath-of-fibularis-longus-muscle",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Plantar_tendon_sheath_of_fibularis_longus_muscler"
+    }
+   ],
+   "sommets": 322,
+   "triangles": 640,
+   "min": [
+    -0.029,
+    0.0287,
+    0.0054
+   ],
+   "max": [
+    -0.0152,
+    0.0358,
+    0.0324
+   ],
+   "centre": [
+    -0.0233,
+    0.032,
+    0.0192
+   ],
+   "aire_m2": 0.000478,
+   "volume_m3": 5.64e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "semimembranosus-bursa",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Semimembranosus_bursar"
+    }
+   ],
+   "sommets": 498,
+   "triangles": 992,
+   "min": [
+    0.0273,
+    0.3986,
+    -0.0099
+   ],
+   "max": [
+    0.0397,
+    0.4192,
+    0.0092
+   ],
+   "centre": [
+    0.0338,
+    0.409,
+    -0.0003
+   ],
+   "aire_m2": 0.000787,
+   "volume_m3": 6.755e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "subcutaneous-bursa-of-lateral-malleolus",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Subcutaneous_bursa_of_lateral_malleolusr"
+    }
+   ],
+   "sommets": 330,
+   "triangles": 656,
+   "min": [
+    -0.0335,
+    0.0596,
+    -0.03
+   ],
+   "max": [
+    -0.0293,
+    0.0798,
+    -0.0118
+   ],
+   "centre": [
+    -0.0315,
+    0.0701,
+    -0.0213
+   ],
+   "aire_m2": 0.000671,
+   "volume_m3": 5.542e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "subcutaneous-bursa-of-medial-malleolus",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Subcutaneous_bursa_of_medial_malleolusr"
+    }
+   ],
+   "sommets": 330,
+   "triangles": 656,
+   "min": [
+    0.0242,
+    0.0778,
+    -0.0183
+   ],
+   "max": [
+    0.0312,
+    0.1013,
+    0.0043
+   ],
+   "centre": [
+    0.0281,
+    0.0902,
+    -0.0068
+   ],
+   "aire_m2": 0.000966,
+   "volume_m3": 8.159e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "subcutaneous-bursa-of-tuberosity-of-tibia",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Subcutaneous_bursa_of_tuberosity_of_tibiar"
+    }
+   ],
+   "sommets": 738,
+   "triangles": 1472,
+   "min": [
+    -0.0161,
+    0.3748,
+    0.0335
+   ],
+   "max": [
+    0.0025,
+    0.3977,
+    0.0423
+   ],
+   "centre": [
+    -0.0063,
+    0.3874,
+    0.0375
+   ],
+   "aire_m2": 0.000815,
+   "volume_m3": 0.000001245,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "subcutaneous-calcaneal-bursa",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Subcutaneous_calcaneal_bursar"
+    }
+   ],
+   "sommets": 1125,
+   "triangles": 2176,
+   "min": [
+    -0.0033,
+    0.0288,
+    -0.0651
+   ],
+   "max": [
+    0.0175,
+    0.057,
+    -0.0555
+   ],
+   "centre": [
+    0.0074,
+    0.0418,
+    -0.0612
+   ],
+   "aire_m2": 0.001078,
+   "volume_m3": 9.108e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "subcutaneous-infrapatellar-bursa",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Subcutaneous_infrapatellar_bursar"
+    }
+   ],
+   "sommets": 738,
+   "triangles": 1472,
+   "min": [
+    -0.0212,
+    0.3987,
+    0.0358
+   ],
+   "max": [
+    0.0025,
+    0.4219,
+    0.0423
+   ],
+   "centre": [
+    -0.0092,
+    0.4109,
+    0.0388
+   ],
+   "aire_m2": 0.001059,
+   "volume_m3": 0.00000174,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "subcutaneous-prepatellar-bursa",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Subcutaneous_prepatellar_bursar"
+    }
+   ],
+   "sommets": 498,
+   "triangles": 992,
+   "min": [
+    -0.0174,
+    0.4319,
+    0.0436
+   ],
+   "max": [
+    0.0007,
+    0.4501,
+    0.0495
+   ],
+   "centre": [
+    -0.0085,
+    0.4412,
+    0.0467
+   ],
+   "aire_m2": 0.000603,
+   "volume_m3": 5.069e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "subfacial-prepatellar-bursa",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Subfacial_prepatellar_bursar"
+    }
+   ],
+   "sommets": 498,
+   "triangles": 992,
+   "min": [
+    -0.0188,
+    0.4311,
+    0.0408
+   ],
+   "max": [
+    0.0021,
+    0.4515,
+    0.0483
+   ],
+   "centre": [
+    -0.0085,
+    0.4414,
+    0.045
+   ],
+   "aire_m2": 0.000725,
+   "volume_m3": 1.701e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "subtendinous-bursa-of-sartorius-muscle",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Subtendinous_bursa_of_sartorius_muscler"
+    }
+   ],
+   "sommets": 650,
+   "triangles": 1296,
+   "min": [
+    0.0052,
+    0.3592,
+    0.012
+   ],
+   "max": [
+    0.0189,
+    0.3972,
+    0.0276
+   ],
+   "centre": [
+    0.0119,
+    0.3807,
+    0.019
+   ],
+   "aire_m2": 0.001063,
+   "volume_m3": 4.882e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "subtendinous-bursa-of-tibialis-anterior",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Subtendinous_bursa_of_tibialis_anteriorr"
+    }
+   ],
+   "sommets": 354,
+   "triangles": 704,
+   "min": [
+    0.011,
+    0.0473,
+    0.0422
+   ],
+   "max": [
+    0.0186,
+    0.0597,
+    0.0537
+   ],
+   "centre": [
+    0.0148,
+    0.0537,
+    0.0479
+   ],
+   "aire_m2": 0.000274,
+   "volume_m3": 1.165e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "subtendinous-calcaneal-bursa",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Subtendinous_calcaneal_bursar"
+    }
+   ],
+   "sommets": 1090,
+   "triangles": 2176,
+   "min": [
+    -0.0075,
+    0.0526,
+    -0.0512
+   ],
+   "max": [
+    0.0117,
+    0.0792,
+    -0.0421
+   ],
+   "centre": [
+    0.0019,
+    0.0643,
+    -0.0465
+   ],
+   "aire_m2": 0.001099,
+   "volume_m3": 0.000002309,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "subtendinous-prepatellar-bursa",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Subtendinous_prepatellar_bursar"
+    }
+   ],
+   "sommets": 498,
+   "triangles": 992,
+   "min": [
+    -0.0206,
+    0.4292,
+    0.0394
+   ],
+   "max": [
+    0.004,
+    0.4532,
+    0.0482
+   ],
+   "centre": [
+    -0.0085,
+    0.4413,
+    0.0443
+   ],
+   "aire_m2": 0.000997,
+   "volume_m3": 2.346e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "suprapatellar-bursa",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Suprapatellar_bursar"
+    }
+   ],
+   "sommets": 1145,
+   "triangles": 2030,
+   "min": [
+    -0.0199,
+    0.496,
+    0.0319
+   ],
+   "max": [
+    0.0041,
+    0.5062,
+    0.0356
+   ],
+   "centre": [
+    -0.0079,
+    0.5023,
+    0.0339
+   ],
+   "aire_m2": 0.000432,
+   "volume_m3": 3.288e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 4,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "tendon-sheath-of-extensor-digitorum-longus",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Tendon_sheath_of_extensor_digitorum_longusr"
+    }
+   ],
+   "sommets": 1034,
+   "triangles": 2064,
+   "min": [
+    -0.0254,
+    0.0701,
+    -0.0082
+   ],
+   "max": [
+    -0.0087,
+    0.1391,
+    0.0382
+   ],
+   "centre": [
+    -0.0164,
+    0.1003,
+    0.0123
+   ],
+   "aire_m2": 0.002371,
+   "volume_m3": 0.00000448,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "tendon-sheath-of-extensor-hallucis-longus",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Tendon_sheath_of_extensor_hallucis_longusr"
+    }
+   ],
+   "sommets": 1186,
+   "triangles": 2368,
+   "min": [
+    -0.0186,
+    0.0618,
+    -0.0047
+   ],
+   "max": [
+    0.0076,
+    0.1397,
+    0.0572
+   ],
+   "centre": [
+    -0.0043,
+    0.0981,
+    0.0208
+   ],
+   "aire_m2": 0.002018,
+   "volume_m3": 0.000003076,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "tendon-sheath-of-flexor-digitorum-longus",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Tendon_sheath_of_flexor_digitorum_longusr"
+    }
+   ],
+   "sommets": 514,
+   "triangles": 1024,
+   "min": [
+    0.0073,
+    0.0328,
+    -0.0355
+   ],
+   "max": [
+    0.0283,
+    0.099,
+    -0.0023
+   ],
+   "centre": [
+    0.0204,
+    0.0623,
+    -0.0252
+   ],
+   "aire_m2": 0.001976,
+   "volume_m3": 0.000003546,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "tendon-sheath-of-flexor-hallucis-longus",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Tendon_sheath_of_flexor_hallucis_longusr"
+    }
+   ],
+   "sommets": 866,
+   "triangles": 1728,
+   "min": [
+    -0.0016,
+    0.0433,
+    -0.0384
+   ],
+   "max": [
+    0.0186,
+    0.0938,
+    -0.0056
+   ],
+   "centre": [
+    0.0102,
+    0.0666,
+    -0.0283
+   ],
+   "aire_m2": 0.001487,
+   "volume_m3": 0.000002418,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "tendon-sheath-of-tibialis-anterior",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Tendon_sheath_of_tibialis_anteriorr"
+    }
+   ],
+   "sommets": 482,
+   "triangles": 960,
+   "min": [
+    -0.0141,
+    0.0714,
+    0.0018
+   ],
+   "max": [
+    0.0157,
+    0.1443,
+    0.0317
+   ],
+   "centre": [
+    0.0006,
+    0.1087,
+    0.0138
+   ],
+   "aire_m2": 0.001879,
+   "volume_m3": 0.000003292,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "tendon-sheath-of-tibialis-posterior-muscle",
+   "categorie": "bourse",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Tendon_sheath_of_tibialis_posterior_muscler"
+    }
+   ],
+   "sommets": 574,
+   "triangles": 1144,
+   "min": [
+    0.0118,
+    0.0568,
+    -0.0296
+   ],
+   "max": [
+    0.0285,
+    0.0963,
+    0.0001
+   ],
+   "centre": [
+    0.0216,
+    0.0753,
+    -0.0175
+   ],
+   "aire_m2": 0.001118,
+   "volume_m3": 0.000001819,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "anterior-intermuscular-septum-of-leg",
+   "categorie": "fascia",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Anterior_intermuscular_septum_of_legr"
+    }
+   ],
+   "sommets": 538,
+   "triangles": 832,
+   "min": [
+    -0.049,
+    0.1137,
+    -0.0174
+   ],
+   "max": [
+    -0.0208,
+    0.4049,
+    0.0027
+   ],
+   "centre": [
+    -0.0382,
+    0.2734,
+    -0.008
+   ],
+   "aire_m2": 0.004121,
+   "volume_m3": -0.00003351,
+   "aretesOuvertes": 168,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "crural-fascia",
+   "categorie": "fascia",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Crural_fasciar"
+    }
+   ],
+   "sommets": 22143,
+   "triangles": 43500,
+   "min": [
+    -0.0698,
+    0.0068,
+    -0.0779
+   ],
+   "max": [
+    0.0506,
+    0.4487,
+    0.1663
+   ],
+   "centre": [
+    -0.0095,
+    0.2238,
+    -0.0037
+   ],
+   "aire_m2": 0.125542,
+   "volume_m3": 0.001382,
+   "aretesOuvertes": 692,
+   "aretesNonVariete": 2,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "flexor-retinaculum-of-ankle",
+   "categorie": "fascia",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Flexor_retinaculum_of_ankler"
+    }
+   ],
+   "sommets": 1600,
+   "triangles": 2784,
+   "min": [
+    0.0145,
+    0.0136,
+    -0.0552
+   ],
+   "max": [
+    0.0301,
+    0.0931,
+    -0.0008
+   ],
+   "centre": [
+    0.0238,
+    0.0525,
+    -0.0345
+   ],
+   "aire_m2": 0.004918,
+   "volume_m3": 0.000002345,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "inferior-extensor-retinaculum-of-ankle",
+   "categorie": "fascia",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Inferior_extensor_retinaculum_of_ankler"
+    }
+   ],
+   "sommets": 799,
+   "triangles": 1264,
+   "min": [
+    -0.0294,
+    0.0781,
+    -0.0142
+   ],
+   "max": [
+    0.0234,
+    0.1064,
+    0.0226
+   ],
+   "centre": [
+    -0.0132,
+    0.0944,
+    0.0081
+   ],
+   "aire_m2": 0.002374,
+   "volume_m3": 0.000001098,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "inferior-fibular-retinaculum",
+   "categorie": "fascia",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Inferior_fibular_retinaculumr"
+    }
+   ],
+   "sommets": 98,
+   "triangles": 140,
+   "min": [
+    -0.0432,
+    0.0252,
+    0.0196
+   ],
+   "max": [
+    -0.0161,
+    0.0736,
+    0.0477
+   ],
+   "centre": [
+    -0.0345,
+    0.0535,
+    0.0315
+   ],
+   "aire_m2": 0.000745,
+   "volume_m3": 0.00001338,
+   "aretesOuvertes": 54,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "lateral-patellar-retinaculum",
+   "categorie": "fascia",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Lateral_patellar_retinaculumr"
+    }
+   ],
+   "sommets": 390,
+   "triangles": 592,
+   "min": [
+    -0.0393,
+    0.4355,
+    -0.0099
+   ],
+   "max": [
+    -0.0257,
+    0.458,
+    0.0388
+   ],
+   "centre": [
+    -0.0335,
+    0.4483,
+    0.0178
+   ],
+   "aire_m2": 0.001216,
+   "volume_m3": 5.204e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "medial-patellar-retinaculum",
+   "categorie": "fascia",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Medial_patellar_retinaculumr"
+    }
+   ],
+   "sommets": 467,
+   "triangles": 736,
+   "min": [
+    0.0122,
+    0.4415,
+    -0.0053
+   ],
+   "max": [
+    0.0446,
+    0.4548,
+    0.0401
+   ],
+   "centre": [
+    0.0295,
+    0.4491,
+    0.0206
+   ],
+   "aire_m2": 0.001201,
+   "volume_m3": 5.077e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "plantar-aponeurosis",
+   "categorie": "fascia",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Plantar_aponeurosisr"
+    }
+   ],
+   "sommets": 885,
+   "triangles": 1624,
+   "min": [
+    -0.0502,
+    0.0068,
+    -0.0397
+   ],
+   "max": [
+    0.0135,
+    0.0259,
+    0.1026
+   ],
+   "centre": [
+    -0.0091,
+    0.0143,
+    0.0405
+   ],
+   "aire_m2": 0.005012,
+   "volume_m3": -0.00003139,
+   "aretesOuvertes": 144,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "popliteal-fascia",
+   "categorie": "fascia",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Popliteal_fasciar"
+    }
+   ],
+   "sommets": 750,
+   "triangles": 1361,
+   "min": [
+    -0.0346,
+    0.4443,
+    -0.0509
+   ],
+   "max": [
+    0.0366,
+    0.5062,
+    -0.0306
+   ],
+   "centre": [
+    0.0002,
+    0.4746,
+    -0.0394
+   ],
+   "aire_m2": 0.004465,
+   "volume_m3": 0.0001726,
+   "aretesOuvertes": 137,
+   "aretesNonVariete": 0,
+   "coupe": true,
+   "bouchons": 0,
+   "contoursOuverts": 2,
+   "normalesSource": true
+  },
+  {
+   "id": "posterior-intermuscular-septum-of-leg",
+   "categorie": "fascia",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Posterior_intermuscular_septum_of_legr"
+    }
+   ],
+   "sommets": 627,
+   "triangles": 1060,
+   "min": [
+    -0.0584,
+    0.1007,
+    -0.0394
+   ],
+   "max": [
+    -0.0154,
+    0.3909,
+    -0.0196
+   ],
+   "centre": [
+    -0.0368,
+    0.2544,
+    -0.0308
+   ],
+   "aire_m2": 0.005693,
+   "volume_m3": -0.00005387,
+   "aretesOuvertes": 182,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "superior-extensor-retinaculum-of-ankle",
+   "categorie": "fascia",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Superior_extensor_retinaculum_of_ankler"
+    }
+   ],
+   "sommets": 663,
+   "triangles": 1040,
+   "min": [
+    -0.0295,
+    0.1101,
+    -0.0148
+   ],
+   "max": [
+    0.0078,
+    0.1417,
+    0.0141
+   ],
+   "centre": [
+    -0.0142,
+    0.1241,
+    0.0037
+   ],
+   "aire_m2": 0.002258,
+   "volume_m3": 0.000001055,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "superior-fibular-retinaculum",
+   "categorie": "fascia",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Superior_fibular_retinaculumr"
+    }
+   ],
+   "sommets": 1607,
+   "triangles": 2608,
+   "min": [
+    -0.0318,
+    0.0368,
+    -0.0331
+   ],
+   "max": [
+    0.0253,
+    0.096,
+    0.0479
+   ],
+   "centre": [
+    -0.0055,
+    0.0727,
+    0.0221
+   ],
+   "aire_m2": 0.005683,
+   "volume_m3": 0.00000265,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "transverse-intermuscular-septum-of-leg",
+   "categorie": "fascia",
+   "sources": [
+    {
+     "fichier": "MuscularSystem100.fbx",
+     "objet": "Transverse_intermuscular_septum_of_legr"
+    }
+   ],
+   "sommets": 1096,
+   "triangles": 1980,
+   "min": [
+    -0.0433,
+    0.1098,
+    -0.0389
+   ],
+   "max": [
+    0.0336,
+    0.4016,
+    -0.0008
+   ],
+   "centre": [
+    -0.0043,
+    0.2737,
+    -0.0211
+   ],
+   "aire_m2": 0.017429,
+   "volume_m3": 0.00005579,
+   "aretesOuvertes": 210,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "common-fibular-nerve",
+   "categorie": "nerf",
+   "sources": [
+    {
+     "fichier": "NervousSystem100.fbx",
+     "objet": "Common_fibular_nerver"
+    }
+   ],
+   "sommets": 830,
+   "triangles": 1594,
+   "min": [
+    -0.0466,
+    0.385,
+    -0.0325
+   ],
+   "max": [
+    -0.0086,
+    0.5062,
+    -0.0169
+   ],
+   "centre": [
+    -0.024,
+    0.4432,
+    -0.028
+   ],
+   "aire_m2": 0.000416,
+   "volume_m3": 1.802e-7,
+   "aretesOuvertes": 12,
+   "aretesNonVariete": 2,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "deep-fibular-nerve",
+   "categorie": "nerf",
+   "sources": [
+    {
+     "fichier": "NervousSystem100.fbx",
+     "objet": "Deep_fibular_nerver"
+    }
+   ],
+   "sommets": 2172,
+   "triangles": 4320,
+   "min": [
+    -0.0466,
+    0.0434,
+    -0.0177
+   ],
+   "max": [
+    0.0079,
+    0.3856,
+    0.0855
+   ],
+   "centre": [
+    -0.0168,
+    0.1983,
+    0.0102
+   ],
+   "aire_m2": 0.00125,
+   "volume_m3": 2.101e-7,
+   "aretesOuvertes": 24,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "infrapatellar-branch-of-saphenous-nerve",
+   "categorie": "nerf",
+   "sources": [
+    {
+     "fichier": "NervousSystem100.fbx",
+     "objet": "Infrapatellar_branch_of_saphenous_nerver"
+    }
+   ],
+   "sommets": 300,
+   "triangles": 576,
+   "min": [
+    -0.0116,
+    0.3468,
+    0.0082
+   ],
+   "max": [
+    0.0233,
+    0.359,
+    0.0389
+   ],
+   "centre": [
+    0.0067,
+    0.3511,
+    0.0239
+   ],
+   "aire_m2": 0.000147,
+   "volume_m3": 1.461e-9,
+   "aretesOuvertes": 24,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "intermediate-dorsal-cutaneous-nerve-of-foot",
+   "categorie": "nerf",
+   "sources": [
+    {
+     "fichier": "NervousSystem100.fbx",
+     "objet": "Intermediate_dorsal_cutaneous_nerve_of_footr"
+    }
+   ],
+   "sommets": 1320,
+   "triangles": 2592,
+   "min": [
+    -0.045,
+    0.029,
+    -0.003
+   ],
+   "max": [
+    -0.0276,
+    0.0951,
+    0.0821
+   ],
+   "centre": [
+    -0.0321,
+    0.0516,
+    0.0352
+   ],
+   "aire_m2": 0.000548,
+   "volume_m3": 8.184e-8,
+   "aretesOuvertes": 48,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "lateral-plantar-nerve",
+   "categorie": "nerf",
+   "sources": [
+    {
+     "fichier": "NervousSystem100.fbx",
+     "objet": "Lateral_plantar_nerver"
+    }
+   ],
+   "sommets": 588,
+   "triangles": 1152,
+   "min": [
+    -0.0192,
+    0.022,
+    -0.0261
+   ],
+   "max": [
+    0.0192,
+    0.058,
+    0.0328
+   ],
+   "centre": [
+    0.0035,
+    0.0333,
+    0.0011
+   ],
+   "aire_m2": 0.000258,
+   "volume_m3": 3.771e-8,
+   "aretesOuvertes": 24,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "medial-dorsal-cutaneous-nerve-of-foot",
+   "categorie": "nerf",
+   "sources": [
+    {
+     "fichier": "NervousSystem100.fbx",
+     "objet": "Medial_dorsal_cutaneous_nerve_of_footr"
+    }
+   ],
+   "sommets": 2064,
+   "triangles": 4032,
+   "min": [
+    -0.0293,
+    0.0269,
+    -0.0029
+   ],
+   "max": [
+    0.0155,
+    0.0953,
+    0.1114
+   ],
+   "centre": [
+    -0.008,
+    0.0546,
+    0.0657
+   ],
+   "aire_m2": 0.000681,
+   "volume_m3": 1.035e-7,
+   "aretesOuvertes": 96,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "medial-plantar-nerve",
+   "categorie": "nerf",
+   "sources": [
+    {
+     "fichier": "NervousSystem100.fbx",
+     "objet": "Medial_plantar_nerver"
+    }
+   ],
+   "sommets": 600,
+   "triangles": 1152,
+   "min": [
+    -0.0004,
+    0.0257,
+    -0.0261
+   ],
+   "max": [
+    0.0192,
+    0.058,
+    0.0539
+   ],
+   "centre": [
+    0.0093,
+    0.0398,
+    0.0202
+   ],
+   "aire_m2": 0.000374,
+   "volume_m3": 5.394e-8,
+   "aretesOuvertes": 48,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "medial-sural-cutaneous-nerve",
+   "categorie": "nerf",
+   "sources": [
+    {
+     "fichier": "NervousSystem100.fbx",
+     "objet": "Medial_sural_cutaneous_nerver"
+    }
+   ],
+   "sommets": 552,
+   "triangles": 982,
+   "min": [
+    0.0015,
+    0.41,
+    -0.0618
+   ],
+   "max": [
+    0.0065,
+    0.5062,
+    -0.0237
+   ],
+   "centre": [
+    0.0047,
+    0.4586,
+    -0.0434
+   ],
+   "aire_m2": 0.000313,
+   "volume_m3": 1.647e-7,
+   "aretesOuvertes": 24,
+   "aretesNonVariete": 0,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "muscular-branches-of-deep-fibular-nerve",
+   "categorie": "nerf",
+   "sources": [
+    {
+     "fichier": "NervousSystem100.fbx",
+     "objet": "Muscular_branches_of_deep_fibular_nerver"
+    }
+   ],
+   "sommets": 444,
+   "triangles": 864,
+   "min": [
+    -0.0286,
+    0.0503,
+    0.0146
+   ],
+   "max": [
+    -0.0066,
+    0.0799,
+    0.0186
+   ],
+   "centre": [
+    -0.0168,
+    0.0646,
+    0.0167
+   ],
+   "aire_m2": 0.000113,
+   "volume_m3": 1.498e-8,
+   "aretesOuvertes": 24,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "saphenous-nerve",
+   "categorie": "nerf",
+   "sources": [
+    {
+     "fichier": "NervousSystem100.fbx",
+     "objet": "Saphenous_nerver"
+    }
+   ],
+   "sommets": 10320,
+   "triangles": 20374,
+   "min": [
+    0.0036,
+    0.1041,
+    -0.0762
+   ],
+   "max": [
+    0.0457,
+    0.5062,
+    0.0171
+   ],
+   "centre": [
+    0.0207,
+    0.3046,
+    -0.0105
+   ],
+   "aire_m2": 0.002082,
+   "volume_m3": 5.125e-7,
+   "aretesOuvertes": 168,
+   "aretesNonVariete": 0,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "superficial-fibular-nerve",
+   "categorie": "nerf",
+   "sources": [
+    {
+     "fichier": "NervousSystem100.fbx",
+     "objet": "Superficial_fibular_nerver"
+    }
+   ],
+   "sommets": 1596,
+   "triangles": 3168,
+   "min": [
+    -0.0466,
+    0.0948,
+    -0.0178
+   ],
+   "max": [
+    -0.0263,
+    0.3855,
+    -0.0021
+   ],
+   "centre": [
+    -0.035,
+    0.2401,
+    -0.012
+   ],
+   "aire_m2": 0.000915,
+   "volume_m3": 1.486e-7,
+   "aretesOuvertes": 24,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "sural-communicating-branch-of-common-fibular-nerve",
+   "categorie": "nerf",
+   "sources": [
+    {
+     "fichier": "NervousSystem100.fbx",
+     "objet": "Sural_communicating_branch_of_common_fibular_nerver"
+    }
+   ],
+   "sommets": 588,
+   "triangles": 1152,
+   "min": [
+    -0.0377,
+    0.3515,
+    -0.0724
+   ],
+   "max": [
+    -0.0014,
+    0.3957,
+    -0.0251
+   ],
+   "centre": [
+    -0.0191,
+    0.3697,
+    -0.0453
+   ],
+   "aire_m2": 0.000245,
+   "volume_m3": 1.528e-8,
+   "aretesOuvertes": 24,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "sural-nerve",
+   "categorie": "nerf",
+   "sources": [
+    {
+     "fichier": "NervousSystem100.fbx",
+     "objet": "Sural_nerver"
+    }
+   ],
+   "sommets": 2052,
+   "triangles": 4032,
+   "min": [
+    -0.0682,
+    0.013,
+    -0.0736
+   ],
+   "max": [
+    0.0063,
+    0.4103,
+    0.1085
+   ],
+   "centre": [
+    -0.0166,
+    0.1649,
+    -0.026
+   ],
+   "aire_m2": 0.001683,
+   "volume_m3": 2.663e-7,
+   "aretesOuvertes": 70,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "tibial-nerve",
+   "categorie": "nerf",
+   "sources": [
+    {
+     "fichier": "NervousSystem100.fbx",
+     "objet": "Tibial_nerver"
+    }
+   ],
+   "sommets": 4752,
+   "triangles": 9382,
+   "min": [
+    -0.0195,
+    0.0575,
+    -0.0367
+   ],
+   "max": [
+    0.0203,
+    0.5062,
+    -0.0128
+   ],
+   "centre": [
+    -0.0062,
+    0.3032,
+    -0.0265
+   ],
+   "aire_m2": 0.002099,
+   "volume_m3": 7.906e-7,
+   "aretesOuvertes": 24,
+   "aretesNonVariete": 2,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "anterior-tibial-artery",
+   "categorie": "artere",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Anterior_tibial_arteryr"
+    }
+   ],
+   "sommets": 3564,
+   "triangles": 7080,
+   "min": [
+    -0.0315,
+    0.0844,
+    -0.0254
+   ],
+   "max": [
+    0.0065,
+    0.3879,
+    0.021
+   ],
+   "centre": [
+    -0.0222,
+    0.2435,
+    0.0086
+   ],
+   "aire_m2": 0.003015,
+   "volume_m3": 0.000001937,
+   "aretesOuvertes": 48,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "arcuate-artery",
+   "categorie": "artere",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Arcuate_arteryr"
+    }
+   ],
+   "sommets": 307,
+   "triangles": 590,
+   "min": [
+    -0.0335,
+    0.0369,
+    0.0144
+   ],
+   "max": [
+    -0.0031,
+    0.067,
+    0.0511
+   ],
+   "centre": [
+    -0.0238,
+    0.0557,
+    0.0358
+   ],
+   "aire_m2": 0.000405,
+   "volume_m3": 2.332e-7,
+   "aretesOuvertes": 24,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "calcaneal-branches-of-fibular-artery",
+   "categorie": "artere",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Calcaneal_branches_of_fibular_arteryr"
+    }
+   ],
+   "sommets": 127,
+   "triangles": 236,
+   "min": [
+    -0.0089,
+    0.0441,
+    -0.0436
+   ],
+   "max": [
+    -0.0004,
+    0.0549,
+    -0.0364
+   ],
+   "centre": [
+    -0.0064,
+    0.0492,
+    -0.0407
+   ],
+   "aire_m2": 0.000055,
+   "volume_m3": -3.801e-10,
+   "aretesOuvertes": 18,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "calcaneal-branches-of-posterior-tibial-artery",
+   "categorie": "artere",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Calcaneal_branches_of_posterior_tibial_arteryr"
+    }
+   ],
+   "sommets": 187,
+   "triangles": 353,
+   "min": [
+    0.0132,
+    0.0386,
+    -0.0464
+   ],
+   "max": [
+    0.0224,
+    0.0503,
+    -0.0243
+   ],
+   "centre": [
+    0.017,
+    0.0424,
+    -0.0321
+   ],
+   "aire_m2": 0.000149,
+   "volume_m3": 1.577e-8,
+   "aretesOuvertes": 21,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "dorsalis-pedis-artery",
+   "categorie": "artere",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Dorsalis_pedis_arteryr"
+    }
+   ],
+   "sommets": 307,
+   "triangles": 590,
+   "min": [
+    -0.0073,
+    0.0516,
+    0.0129
+   ],
+   "max": [
+    0.0065,
+    0.0853,
+    0.0787
+   ],
+   "centre": [
+    -0.0018,
+    0.0685,
+    0.0437
+   ],
+   "aire_m2": 0.00065,
+   "volume_m3": 1.936e-7,
+   "aretesOuvertes": 24,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "fibular-artery",
+   "categorie": "artere",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Fibular_arteryr"
+    }
+   ],
+   "sommets": 5305,
+   "triangles": 10388,
+   "min": [
+    -0.0364,
+    0.0546,
+    -0.0476
+   ],
+   "max": [
+    -0.0133,
+    0.3751,
+    -0.0186
+   ],
+   "centre": [
+    -0.0253,
+    0.2369,
+    -0.0317
+   ],
+   "aire_m2": 0.003704,
+   "volume_m3": -2.252e-7,
+   "aretesOuvertes": 222,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "inferior-lateral-genicular-artery",
+   "categorie": "artere",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Inferior_lateral_genicular_arteryr"
+    }
+   ],
+   "sommets": 481,
+   "triangles": 943,
+   "min": [
+    -0.0416,
+    0.4289,
+    -0.0377
+   ],
+   "max": [
+    0.0022,
+    0.4558,
+    0.0331
+   ],
+   "centre": [
+    -0.0257,
+    0.4452,
+    -0.0191
+   ],
+   "aire_m2": 0.000796,
+   "volume_m3": -4.177e-7,
+   "aretesOuvertes": 19,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "inferior-medial-genicular-artery",
+   "categorie": "artere",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Inferior_medial_genicular_arteryr"
+    }
+   ],
+   "sommets": 1676,
+   "triangles": 3304,
+   "min": [
+    0.0022,
+    0.4135,
+    -0.037
+   ],
+   "max": [
+    0.0404,
+    0.4405,
+    0.0381
+   ],
+   "centre": [
+    0.0251,
+    0.4227,
+    -0.0104
+   ],
+   "aire_m2": 0.000965,
+   "volume_m3": -7.627e-7,
+   "aretesOuvertes": 48,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "lateral-plantar-artery",
+   "categorie": "artere",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Lateral_plantar_arteryr"
+    }
+   ],
+   "sommets": 186,
+   "triangles": 353,
+   "min": [
+    -0.0272,
+    0.02,
+    -0.002
+   ],
+   "max": [
+    0.0135,
+    0.0405,
+    0.0185
+   ],
+   "centre": [
+    -0.0059,
+    0.0302,
+    0.0067
+   ],
+   "aire_m2": 0.000231,
+   "volume_m3": 6.069e-8,
+   "aretesOuvertes": 19,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "lateral-tarsal-artery",
+   "categorie": "artere",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Lateral_tarsal_arteryr"
+    }
+   ],
+   "sommets": 248,
+   "triangles": 472,
+   "min": [
+    -0.0327,
+    0.0368,
+    0.0067
+   ],
+   "max": [
+    0.006,
+    0.0861,
+    0.0158
+   ],
+   "centre": [
+    -0.0154,
+    0.0645,
+    0.0103
+   ],
+   "aire_m2": 0.00052,
+   "volume_m3": 2.111e-7,
+   "aretesOuvertes": 24,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "medial-plantar-artery",
+   "categorie": "artere",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Medial_plantar_arteryr"
+    }
+   ],
+   "sommets": 307,
+   "triangles": 590,
+   "min": [
+    0.0086,
+    0.0367,
+    -0.0018
+   ],
+   "max": [
+    0.0176,
+    0.0436,
+    0.0394
+   ],
+   "centre": [
+    0.012,
+    0.0399,
+    0.0186
+   ],
+   "aire_m2": 0.000254,
+   "volume_m3": 7.448e-8,
+   "aretesOuvertes": 24,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "middle-genicular-artery",
+   "categorie": "artere",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Middle_genicular_arteryr"
+    }
+   ],
+   "sommets": 1060,
+   "triangles": 2007,
+   "min": [
+    -0.0263,
+    0.4633,
+    -0.0323
+   ],
+   "max": [
+    0.0269,
+    0.4889,
+    -0.0148
+   ],
+   "centre": [
+    0.0019,
+    0.476,
+    -0.0232
+   ],
+   "aire_m2": 0.000573,
+   "volume_m3": -6.571e-7,
+   "aretesOuvertes": 113,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "patellar-anastomosis",
+   "categorie": "artere",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Patellar_anastomosisr"
+    }
+   ],
+   "sommets": 2008,
+   "triangles": 3896,
+   "min": [
+    -0.0402,
+    0.3737,
+    -0.0087
+   ],
+   "max": [
+    0.0211,
+    0.5016,
+    0.0549
+   ],
+   "centre": [
+    -0.0179,
+    0.443,
+    0.0341
+   ],
+   "aire_m2": 0.001926,
+   "volume_m3": 4.65e-7,
+   "aretesOuvertes": 120,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "popliteal-artery",
+   "categorie": "artere",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Popliteal_arteryr"
+    }
+   ],
+   "sommets": 1251,
+   "triangles": 2380,
+   "min": [
+    -0.0189,
+    0.3737,
+    -0.0393
+   ],
+   "max": [
+    0.0074,
+    0.5062,
+    -0.0047
+   ],
+   "centre": [
+    -0.0012,
+    0.4417,
+    -0.0256
+   ],
+   "aire_m2": 0.002644,
+   "volume_m3": 0.00000688,
+   "aretesOuvertes": 24,
+   "aretesNonVariete": 0,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "posterior-tibial-artery",
+   "categorie": "artere",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Posterior_tibial_arteryr"
+    }
+   ],
+   "sommets": 3328,
+   "triangles": 6608,
+   "min": [
+    -0.0197,
+    0.0386,
+    -0.0325
+   ],
+   "max": [
+    0.0239,
+    0.3751,
+    -0.0011
+   ],
+   "centre": [
+    0.0011,
+    0.2286,
+    -0.0202
+   ],
+   "aire_m2": 0.004613,
+   "volume_m3": 0.000001943,
+   "aretesOuvertes": 48,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "superior-lateral-genicular-artery",
+   "categorie": "artere",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Superior_lateral_genicular_arteryr"
+    }
+   ],
+   "sommets": 235,
+   "triangles": 408,
+   "min": [
+    -0.043,
+    0.4788,
+    -0.0004
+   ],
+   "max": [
+    -0.0217,
+    0.5062,
+    0.0336
+   ],
+   "centre": [
+    -0.0362,
+    0.4953,
+    0.0101
+   ],
+   "aire_m2": 0.000385,
+   "volume_m3": 2.741e-7,
+   "aretesOuvertes": 10,
+   "aretesNonVariete": 0,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "superior-medial-genicular-artery",
+   "categorie": "artere",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Superior_medial_genicular_arteryr"
+    }
+   ],
+   "sommets": 3250,
+   "triangles": 6164,
+   "min": [
+    -0.0011,
+    0.4255,
+    -0.0087
+   ],
+   "max": [
+    0.0352,
+    0.5062,
+    0.0414
+   ],
+   "centre": [
+    0.0275,
+    0.4797,
+    0.0231
+   ],
+   "aire_m2": 0.001478,
+   "volume_m3": -0.000004974,
+   "aretesOuvertes": 138,
+   "aretesNonVariete": 0,
+   "coupe": true,
+   "bouchons": 2,
+   "contoursOuverts": 1,
+   "normalesSource": true
+  },
+  {
+   "id": "anterior-tibial-veins",
+   "categorie": "veine",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Anterior_tibial_veinsr"
+    }
+   ],
+   "sommets": 3800,
+   "triangles": 7552,
+   "min": [
+    -0.0383,
+    0.1192,
+    -0.031
+   ],
+   "max": [
+    -0.0116,
+    0.4105,
+    0.0162
+   ],
+   "centre": [
+    -0.0283,
+    0.2849,
+    -0.0005
+   ],
+   "aire_m2": 0.003643,
+   "volume_m3": 4.579e-7,
+   "aretesOuvertes": 48,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "dorsal-venous-arch-of-foot",
+   "categorie": "veine",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Dorsal_venous_arch_of_footr"
+    }
+   ],
+   "sommets": 484,
+   "triangles": 944,
+   "min": [
+    -0.0361,
+    0.0439,
+    -0.001
+   ],
+   "max": [
+    0.0094,
+    0.0639,
+    0.0637
+   ],
+   "centre": [
+    -0.0229,
+    0.0548,
+    0.0372
+   ],
+   "aire_m2": 0.00057,
+   "volume_m3": 3.037e-7,
+   "aretesOuvertes": 24,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "fibular-veins",
+   "categorie": "veine",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Fibular_veinsr"
+    }
+   ],
+   "sommets": 2382,
+   "triangles": 4720,
+   "min": [
+    -0.0305,
+    0.033,
+    -0.0439
+   ],
+   "max": [
+    -0.0072,
+    0.3543,
+    -0.0115
+   ],
+   "centre": [
+    -0.0198,
+    0.2156,
+    -0.0319
+   ],
+   "aire_m2": 0.003773,
+   "volume_m3": 0.000003611,
+   "aretesOuvertes": 44,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "genicular-veins",
+   "categorie": "veine",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Genicular_veinsr"
+    }
+   ],
+   "sommets": 8058,
+   "triangles": 15821,
+   "min": [
+    -0.0444,
+    0.3678,
+    -0.0408
+   ],
+   "max": [
+    0.0401,
+    0.5062,
+    0.0457
+   ],
+   "centre": [
+    -0.0116,
+    0.441,
+    0.0069
+   ],
+   "aire_m2": 0.004024,
+   "volume_m3": -0.000002761,
+   "aretesOuvertes": 197,
+   "aretesNonVariete": 4,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 4,
+   "normalesSource": true
+  },
+  {
+   "id": "great-saphenous-vein",
+   "categorie": "veine",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Great_saphenous_veinr"
+    }
+   ],
+   "sommets": 4748,
+   "triangles": 9320,
+   "min": [
+    0.0048,
+    0.0583,
+    -0.0324
+   ],
+   "max": [
+    0.0564,
+    0.5062,
+    0.0633
+   ],
+   "centre": [
+    0.0274,
+    0.3073,
+    -0.0003
+   ],
+   "aire_m2": 0.005172,
+   "volume_m3": 0.000002646,
+   "aretesOuvertes": 70,
+   "aretesNonVariete": 2,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "lateral-plantar-veins",
+   "categorie": "veine",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Lateral_plantar_veinsr"
+    }
+   ],
+   "sommets": 248,
+   "triangles": 472,
+   "min": [
+    -0.0262,
+    0.015,
+    -0.0016
+   ],
+   "max": [
+    0.0135,
+    0.036,
+    0.0186
+   ],
+   "centre": [
+    -0.0062,
+    0.0254,
+    0.0065
+   ],
+   "aire_m2": 0.000218,
+   "volume_m3": 5.995e-8,
+   "aretesOuvertes": 24,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "medial-plantar-veins",
+   "categorie": "veine",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Medial_plantar_veinsr"
+    }
+   ],
+   "sommets": 484,
+   "triangles": 944,
+   "min": [
+    0.0086,
+    0.0182,
+    -0.0018
+   ],
+   "max": [
+    0.0181,
+    0.0391,
+    0.0979
+   ],
+   "centre": [
+    0.0139,
+    0.0321,
+    0.044
+   ],
+   "aire_m2": 0.000522,
+   "volume_m3": 1.569e-7,
+   "aretesOuvertes": 24,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "popliteal-vein",
+   "categorie": "veine",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Popliteal_veinr"
+    }
+   ],
+   "sommets": 1101,
+   "triangles": 2080,
+   "min": [
+    -0.0171,
+    0.4076,
+    -0.041
+   ],
+   "max": [
+    0.0034,
+    0.5062,
+    -0.0007
+   ],
+   "centre": [
+    -0.0029,
+    0.4589,
+    -0.026
+   ],
+   "aire_m2": 0.002121,
+   "volume_m3": 0.000006894,
+   "aretesOuvertes": 24,
+   "aretesNonVariete": 0,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "posterior-tibial-veins",
+   "categorie": "veine",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Posterior_tibial_veinsr"
+    }
+   ],
+   "sommets": 4036,
+   "triangles": 8024,
+   "min": [
+    -0.025,
+    0.034,
+    -0.0337
+   ],
+   "max": [
+    0.028,
+    0.3755,
+    -0.0015
+   ],
+   "centre": [
+    0.0064,
+    0.2258,
+    -0.0198
+   ],
+   "aire_m2": 0.004289,
+   "volume_m3": 0.000001824,
+   "aretesOuvertes": 48,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "small-saphenous-vein",
+   "categorie": "veine",
+   "sources": [
+    {
+     "fichier": "CardioVascular41.fbx",
+     "objet": "Small_saphenous_veinr"
+    }
+   ],
+   "sommets": 4744,
+   "triangles": 9440,
+   "min": [
+    -0.0316,
+    0.0341,
+    -0.0749
+   ],
+   "max": [
+    0.0034,
+    0.4905,
+    0.0004
+   ],
+   "centre": [
+    -0.0076,
+    0.2852,
+    -0.0538
+   ],
+   "aire_m2": 0.005407,
+   "volume_m3": 0.000003426,
+   "aretesOuvertes": 48,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "anterior-region-of-ankle",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Anterior_region_of_ankler"
+    }
+   ],
+   "sommets": 1370,
+   "triangles": 2176,
+   "min": [
+    -0.0391,
+    0.0564,
+    -0.0505
+   ],
+   "max": [
+    0.031,
+    0.1263,
+    0.0301
+   ],
+   "centre": [
+    -0.0091,
+    0.1037,
+    -0.0016
+   ],
+   "aire_m2": 0.012185,
+   "volume_m3": 0.00001626,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "anterior-region-of-knee",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Anterior_region_of_kneer"
+    }
+   ],
+   "sommets": 1718,
+   "triangles": 2992,
+   "min": [
+    -0.0663,
+    0.3798,
+    -0.012
+   ],
+   "max": [
+    0.0569,
+    0.5061,
+    0.0827
+   ],
+   "centre": [
+    -0.0087,
+    0.4447,
+    0.0423
+   ],
+   "aire_m2": 0.047745,
+   "volume_m3": 0.00006874,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "anterior-region-of-leg",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Anterior_region_of_legr"
+    }
+   ],
+   "sommets": 2782,
+   "triangles": 5008,
+   "min": [
+    -0.0724,
+    0.1206,
+    -0.0243
+   ],
+   "max": [
+    0.0456,
+    0.3899,
+    0.0485
+   ],
+   "centre": [
+    -0.0145,
+    0.2654,
+    0.0104
+   ],
+   "aire_m2": 0.077961,
+   "volume_m3": 0.0001131,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "distal-transverse-arch-of-foot",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Distal_transverse_arch_of_footr"
+    }
+   ],
+   "sommets": 235,
+   "triangles": 320,
+   "min": [
+    -0.0688,
+    -0.0002,
+    0.0696
+   ],
+   "max": [
+    -0.0101,
+    0.0095,
+    0.1132
+   ],
+   "centre": [
+    -0.0355,
+    0.0033,
+    0.0912
+   ],
+   "aire_m2": 0.002985,
+   "volume_m3": 0.000003772,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "dorsal-surfaces-of-digits-of-foot",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Dorsal_surfaces_of_digits_of_footr"
+    }
+   ],
+   "sommets": 648,
+   "triangles": 1157,
+   "min": [
+    -0.0726,
+    0.0114,
+    0.0765
+   ],
+   "max": [
+    0.0139,
+    0.0382,
+    0.1748
+   ],
+   "centre": [
+    -0.0319,
+    0.0234,
+    0.1325
+   ],
+   "aire_m2": 0.007376,
+   "volume_m3": 0.0001215,
+   "aretesOuvertes": 137,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "dorsum-of-foot",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Dorsum_of_footr"
+    }
+   ],
+   "sommets": 882,
+   "triangles": 1392,
+   "min": [
+    -0.0447,
+    0.0325,
+    -0.0222
+   ],
+   "max": [
+    0.031,
+    0.092,
+    0.0587
+   ],
+   "centre": [
+    -0.0127,
+    0.0677,
+    0.0265
+   ],
+   "aire_m2": 0.009193,
+   "volume_m3": 0.00001229,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "hallucial-eminence",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Hallucial_eminencer"
+    }
+   ],
+   "sommets": 618,
+   "triangles": 1040,
+   "min": [
+    -0.0119,
+    0.0005,
+    0.0781
+   ],
+   "max": [
+    0.0244,
+    0.0308,
+    0.1295
+   ],
+   "centre": [
+    0.0099,
+    0.0101,
+    0.1034
+   ],
+   "aire_m2": 0.004716,
+   "volume_m3": 0.000006411,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "heel-region",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Heel_regionr"
+    }
+   ],
+   "sommets": 1382,
+   "triangles": 2496,
+   "min": [
+    -0.0348,
+    0.002,
+    -0.0792
+   ],
+   "max": [
+    0.0328,
+    0.0692,
+    -0.0168
+   ],
+   "centre": [
+    0.0067,
+    0.0271,
+    -0.0538
+   ],
+   "aire_m2": 0.017159,
+   "volume_m3": 0.00002457,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "lateral-border-of-foot",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Lateral_border_of_footr"
+    }
+   ],
+   "sommets": 777,
+   "triangles": 1216,
+   "min": [
+    -0.0711,
+    0.0069,
+    -0.0389
+   ],
+   "max": [
+    -0.0252,
+    0.0491,
+    0.0872
+   ],
+   "centre": [
+    -0.049,
+    0.0233,
+    0.0138
+   ],
+   "aire_m2": 0.007161,
+   "volume_m3": 0.000009285,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "lateral-malleolus",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Lateral_malleolusr"
+    }
+   ],
+   "sommets": 475,
+   "triangles": 768,
+   "min": [
+    -0.0421,
+    0.0472,
+    -0.0458
+   ],
+   "max": [
+    -0.0176,
+    0.0998,
+    -0.0092
+   ],
+   "centre": [
+    -0.0336,
+    0.0735,
+    -0.0298
+   ],
+   "aire_m2": 0.004087,
+   "volume_m3": 0.000005481,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "lateral-part-of-longitudinal-arch-of-foot",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Lateral_part_of_longitudinal_arch_of_footr"
+    }
+   ],
+   "sommets": 420,
+   "triangles": 624,
+   "min": [
+    -0.0688,
+    0.0034,
+    -0.0355
+   ],
+   "max": [
+    -0.0231,
+    0.0142,
+    0.0772
+   ],
+   "centre": [
+    -0.0445,
+    0.0083,
+    0.0241
+   ],
+   "aire_m2": 0.004898,
+   "volume_m3": 0.00000622,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "lateral-retromalleolar-region",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Lateral_retromalleolar_regionr"
+    }
+   ],
+   "sommets": 566,
+   "triangles": 848,
+   "min": [
+    -0.0377,
+    0.0427,
+    -0.0695
+   ],
+   "max": [
+    0.0111,
+    0.1195,
+    -0.0277
+   ],
+   "centre": [
+    -0.0107,
+    0.085,
+    -0.0514
+   ],
+   "aire_m2": 0.005803,
+   "volume_m3": 0.0000075,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "medial-border-of-foot",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Medial_border_of_footr"
+    }
+   ],
+   "sommets": 785,
+   "triangles": 1232,
+   "min": [
+    0.0135,
+    0.0065,
+    -0.0343
+   ],
+   "max": [
+    0.0341,
+    0.0779,
+    0.0972
+   ],
+   "centre": [
+    0.027,
+    0.0396,
+    0.0338
+   ],
+   "aire_m2": 0.010094,
+   "volume_m3": 0.00001363,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "medial-malleolus",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Medial_malleolusr"
+    }
+   ],
+   "sommets": 401,
+   "triangles": 608,
+   "min": [
+    0.0255,
+    0.0557,
+    -0.0343
+   ],
+   "max": [
+    0.0343,
+    0.0981,
+    0.0079
+   ],
+   "centre": [
+    0.0307,
+    0.0772,
+    -0.0135
+   ],
+   "aire_m2": 0.003179,
+   "volume_m3": 0.000004215,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "medial-part-of-longitudinal-arch-of-foot",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Medial_part_of_longitudinal_arch_of_footr"
+    }
+   ],
+   "sommets": 312,
+   "triangles": 432,
+   "min": [
+    -0.0155,
+    0.0023,
+    -0.0168
+   ],
+   "max": [
+    0.0292,
+    0.0283,
+    0.091
+   ],
+   "centre": [
+    0.0133,
+    0.0142,
+    0.0388
+   ],
+   "aire_m2": 0.004305,
+   "volume_m3": 0.000005304,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "medial-retromalleolar-region",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Medial_retromalleolar_regionr"
+    }
+   ],
+   "sommets": 606,
+   "triangles": 928,
+   "min": [
+    0.0034,
+    0.0482,
+    -0.0695
+   ],
+   "max": [
+    0.0333,
+    0.1181,
+    -0.0083
+   ],
+   "centre": [
+    0.0214,
+    0.0842,
+    -0.0443
+   ],
+   "aire_m2": 0.005603,
+   "volume_m3": 0.000007216,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "metatarsal-region",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Metatarsal_regionr"
+    }
+   ],
+   "sommets": 1167,
+   "triangles": 1968,
+   "min": [
+    -0.0653,
+    0.0207,
+    0.0144
+   ],
+   "max": [
+    0.0207,
+    0.0718,
+    0.1139
+   ],
+   "centre": [
+    -0.0227,
+    0.044,
+    0.072
+   ],
+   "aire_m2": 0.014161,
+   "volume_m3": 0.00001971,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "nail-plate-foot",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Nail_plate_(foot)r"
+    }
+   ],
+   "sommets": 978,
+   "triangles": 1936,
+   "min": [
+    -0.0719,
+    0.0151,
+    0.1151
+   ],
+   "max": [
+    -0.0042,
+    0.0257,
+    0.1733
+   ],
+   "centre": [
+    -0.035,
+    0.0212,
+    0.153
+   ],
+   "aire_m2": 0.001468,
+   "volume_m3": 6.307e-7,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "plantar-surfaces-of-digits-of-foot",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Plantar_surfaces_of_digits_of_footr"
+    }
+   ],
+   "sommets": 4849,
+   "triangles": 8112,
+   "min": [
+    -0.0726,
+    -0.0004,
+    0.0768
+   ],
+   "max": [
+    0.0123,
+    0.0185,
+    0.1748
+   ],
+   "centre": [
+    -0.0345,
+    0.0091,
+    0.1344
+   ],
+   "aire_m2": 0.014892,
+   "volume_m3": 0.00001915,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "popliteal-fossa",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Popliteal_fossar"
+    }
+   ],
+   "sommets": 318,
+   "triangles": 480,
+   "min": [
+    -0.0439,
+    0.4652,
+    -0.0492
+   ],
+   "max": [
+    0.0349,
+    0.5054,
+    -0.0285
+   ],
+   "centre": [
+    -0.006,
+    0.4861,
+    -0.0405
+   ],
+   "aire_m2": 0.005937,
+   "volume_m3": 0.000008045,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "posterior-region-of-knee",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Posterior_region_of_kneer"
+    }
+   ],
+   "sommets": 1593,
+   "triangles": 2614,
+   "min": [
+    -0.0656,
+    0.3878,
+    -0.0738
+   ],
+   "max": [
+    0.0574,
+    0.5062,
+    0.0162
+   ],
+   "centre": [
+    -0.0054,
+    0.4465,
+    -0.0316
+   ],
+   "aire_m2": 0.037525,
+   "volume_m3": 0.00005288,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": true,
+   "bouchons": 1,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "posterior-region-of-leg",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Posterior_region_of_legr"
+    }
+   ],
+   "sommets": 2718,
+   "triangles": 4880,
+   "min": [
+    -0.0724,
+    0.1177,
+    -0.0887
+   ],
+   "max": [
+    0.046,
+    0.4068,
+    -0.004
+   ],
+   "centre": [
+    -0.0122,
+    0.2747,
+    -0.0546
+   ],
+   "aire_m2": 0.098752,
+   "volume_m3": 0.0001441,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "proximal-transverse-arch-of-foot",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Proximal_transverse_arch_of_footr"
+    }
+   ],
+   "sommets": 252,
+   "triangles": 352,
+   "min": [
+    -0.0319,
+    0.003,
+    -0.0354
+   ],
+   "max": [
+    0.0293,
+    0.0277,
+    -0.0003
+   ],
+   "centre": [
+    -0.0004,
+    0.0092,
+    -0.0167
+   ],
+   "aire_m2": 0.002765,
+   "volume_m3": 0.000003406,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  },
+  {
+   "id": "sole",
+   "categorie": "peau",
+   "sources": [
+    {
+     "fichier": "Regions of human body100.fbx",
+     "objet": "Soler"
+    }
+   ],
+   "sommets": 459,
+   "triangles": 704,
+   "min": [
+    -0.0456,
+    0.0028,
+    -0.0129
+   ],
+   "max": [
+    0.0147,
+    0.0153,
+    0.09
+   ],
+   "centre": [
+    -0.0155,
+    0.0078,
+    0.0377
+   ],
+   "aire_m2": 0.008375,
+   "volume_m3": 0.00001142,
+   "aretesOuvertes": 0,
+   "aretesNonVariete": 0,
+   "coupe": false,
+   "bouchons": 0,
+   "contoursOuverts": 0,
+   "normalesSource": true
+  }
+ ],
+ "nonRetenus": [
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "Plantar_interossei_musclesr",
+   "triangles": 1242
+  },
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "Medial_head_of_flexor_hallucis_brevisr",
+   "triangles": 514
+  },
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "Lateral_head_of_flexor_hallucis_brevisr",
+   "triangles": 966
+  },
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "Flexor_digiti_minimi_of_footr",
+   "triangles": 464
+  },
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "Abductor_digiti_minimi_of_footr",
+   "triangles": 1280
+  },
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "Abductor_hallucisr",
+   "triangles": 1688
+  },
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "Flexor_digitorum_brevisr",
+   "triangles": 3224
+  },
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "Transverse_head_of_adductor_hallucisr",
+   "triangles": 366
+  },
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "Oblique_head_of_adductor_hallucisr",
+   "triangles": 904
+  },
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "Dorsal_interossei_muscles_of_footr",
+   "triangles": 1946
+  },
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "(Opponens_digiti_minimi_muscle_of_foot)r",
+   "triangles": 236
+  },
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "Extensor_hallucis_brevisr",
+   "triangles": 1118
+  },
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "Extensor_digitorum_brevisr",
+   "triangles": 3184
+  },
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "Lumbrical_muscles_of_footr",
+   "triangles": 418
+  },
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "Quadratus_plantae_muscler",
+   "triangles": 1176
+  },
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "Adductor_magnusr",
+   "triangles": 8192
+  },
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "Fascia_latar",
+   "triangles": 12907
+  },
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "Medial_femoral_intermuscular_septumr",
+   "triangles": 7713
+  },
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "Lateral_femoral_intermuscular_septumr",
+   "triangles": 588
+  },
+  {
+   "fichier": "MuscularSystem100.fbx",
+   "objet": "Superficial_transverse_metatarsal_ligamentr",
+   "triangles": 99
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Intersesamoid_ligamentr",
+   "triangles": 56
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Plantar_metatarsal_ligamentsr",
+   "triangles": 48
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Dorsal_metatarsal_ligamentsr",
+   "triangles": 56
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Metatarsal_interosseous_ligamentsr",
+   "triangles": 48
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Collateral_interphalangeal_ligaments_of_footr",
+   "triangles": 2696
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Articular_capsules_of_proximal_interphalangeal_joints_of_footr",
+   "triangles": 1464
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Articular_capsules_of_distal_interphalangeal_joints_of_footr",
+   "triangles": 1424
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Plantar_interphalangeal_ligamentsr",
+   "triangles": 1616
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Articular_capsule_of_interphalangeal_joint_of_great_toer",
+   "triangles": 384
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Plantar_metatarsophalangeal_ligamentsr",
+   "triangles": 880
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Collateral_metatarsophalangeal_ligamentsr",
+   "triangles": 1616
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Articular_capsules_of_metatarsophalangeal_jointsr",
+   "triangles": 1752
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Deep_transverse_metatarsal_ligamentr",
+   "triangles": 152
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Cuneometatarsal_interosseous_ligamentsr",
+   "triangles": 36
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Dorsal_tarsometatarsal_ligamentsr",
+   "triangles": 390
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Plantar_tarsometatarsal_ligamentsr",
+   "triangles": 100
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Plantar_cuneonavicular_ligamentsr",
+   "triangles": 52
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Intercuneiform_interosseous_ligamentsr",
+   "triangles": 24
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Plantar_intercuneiform_ligamentsr",
+   "triangles": 24
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Plantar_cuneocuboid_ligamentr",
+   "triangles": 96
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Dorsal_intercuneiform_ligamentsr",
+   "triangles": 24
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Cuneocuboid_interosseous_ligamentr",
+   "triangles": 80
+  },
+  {
+   "fichier": "Joints100.fbx",
+   "objet": "Dorsal_cuneonavicular_ligamentsr",
+   "triangles": 60
+  },
+  {
+   "fichier": "Regions of human body100.fbx",
+   "objet": "Anterior_region_of_thighr",
+   "triangles": 1888
+  },
+  {
+   "fichier": "Regions of human body100.fbx",
+   "objet": "Posterior_region_of_thighr",
+   "triangles": 1000
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+/* Règles du jeu, retirées de css/app.css. Les classes .sous-titre, .avance et .rangee y sont restées ;
+   .titre-jeu y est devenue .titre-mode. */
+.app[data-mode="jouer"] .mode[data-mode="jouer"][aria-pressed="true"] { background: var(--bleu); }
+.jeux { display: grid; gap: 10px; margin-top: 12px; }
+.jeu { display: grid; grid-template-columns: 46px 1fr auto; gap: 12px; align-items: center; width: 100%; padding: 12px 13px; text-align: left; border: 1px solid var(--trait-fort); border-bottom-width: 3px; border-radius: 13px; background: #fff; transition: transform .14s var(--ressort), border-color .15s; }
+.jeu:hover { border-color: var(--bleu); transform: translateY(-2px); }
+.jeu:active { transform: translateY(1px); border-bottom-width: 1px; margin-bottom: 2px; }
+.jeu-ico { width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; background: var(--bleu-pale); color: var(--bleu); }
+.jeu-ico .ico { width: 26px; height: 26px; }
+.jeu b { display: block; font: 800 22px/1.05 var(--etroit); }
+.jeu span { color: var(--encre-2); font-size: 13.8px; line-height: 1.3; display: block; margin-top: 2px; }
+.jeu-record { font: 700 16px/1 var(--etroit); color: var(--encre-2); text-align: right; white-space: nowrap; }
+.jeu-record .etoiles { display: flex; justify-content: flex-end; margin-bottom: 4px; }
+.etoiles { display: inline-flex; gap: 2px; color: #cfd5dd; }
+.etoiles .ico { width: 18px; height: 18px; fill: currentColor; stroke: none; }
+.etoiles .gagnee { color: var(--or); }
+.themes { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.tableau { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 14px 0; }
+.tableau div { padding: 9px 6px 7px; border: 1px solid var(--trait-fort); border-radius: 10px; text-align: center; background: #fff; }
+.tableau b { display: block; font: 800 30px/1 var(--etroit); font-variant-numeric: tabular-nums; }
+.tableau small { font: 600 13px/1 var(--etroit); text-transform: uppercase; letter-spacing: .08em; color: var(--encre-2); }
+.question { margin-top: 16px; padding: 14px; border: 1.5px solid var(--encre); border-radius: 13px; background: #fff; }
+.question small { font: 700 14px/1 var(--etroit); text-transform: uppercase; letter-spacing: .09em; color: var(--encre-2); }
+.question p { font: 800 27px/1.08 var(--etroit); margin-top: 5px; text-wrap: balance; }
+.question em { font-style: italic; font-family: var(--texte); font-weight: 500; font-size: 15px; color: var(--encre-2); display: block; margin-top: 4px; }
+.qcm { display: grid; gap: 7px; margin-top: 12px; }
+.qcm .touche { justify-content: flex-start; min-height: 46px; white-space: normal; text-align: left; line-height: 1.2; padding: 8px 13px; }
+.qcm .touche.juste { background: var(--vert); border-color: #0c7a4d; color: #fff; }
+.qcm .touche.faux { background: var(--rouge); border-color: #a82033; color: #fff; }
+.retour { margin-top: 12px; padding: 11px 13px; border-radius: 11px; background: var(--papier-2); font-size: 14.2px; }
+.retour.juste { background: #e3f6ee; color: #0b5c3a; }
+.retour.faux { background: #fde8eb; color: #7d1626; }
+.retour b { display: block; margin-bottom: 2px; }
+.bilan { text-align: center; padding: 8px 0 4px; }
+.bilan .etoiles .ico { width: 44px; height: 44px; }
+.bilan .etoiles .gagnee { animation: etoile .5s var(--ressort) backwards; }
+.bilan .etoiles .gagnee:nth-child(2) { animation-delay: .15s; }
+.bilan .etoiles .gagnee:nth-child(3) { animation-delay: .3s; }
+@keyframes etoile { from { transform: scale(0) rotate(-40deg); } to { transform: scale(1) rotate(0); } }
+.bilan-score { font: 800 68px/1 var(--etroit); margin-top: 6px; font-variant-numeric: tabular-nums; }
+.bilan-score small { font-size: 26px; color: var(--encre-2); font-weight: 600; }
+.pieces { display: grid; gap: 4px; margin-top: 12px; }
+.pieces li { display: flex; align-items: center; gap: 9px; padding: 6px 8px; border-radius: 8px; font-size: 14.2px; }
+.pieces li[data-place="true"] { color: var(--encre-3); text-decoration: line-through; text-decoration-color: rgba(21, 35, 59, .3); }
+.pieces li[data-place="true"] .num { background: var(--vert); }
+.pieces li[data-actif="true"] { background: var(--bleu-pale); }
+.pieces li[data-rate="true"] { color: var(--encre-3); text-decoration: line-through; text-decoration-color: rgba(21, 35, 59, .3); }
+.pieces li[data-rate="true"] .num { background: var(--rouge); }
+.pieces li[data-rate="false"] .num { background: var(--vert); }
+/* pendant une partie, la nomenclature donnerait les réponses */
+.app[data-partie] .panneau-liste { visibility: hidden; }
+.app[data-partie] .ouvre-panneau[data-ouvrir="liste"] { display: none; }
+.app[data-partie] { --w-liste: 0px; }

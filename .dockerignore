@@ -1,0 +1,15 @@
+# Ce que Docker reçoit pour construire l'image : la page, les dossiers qu'elle
+# lit et la configuration du serveur. Tout est écarté d'abord, puis repris nom par
+# nom : un dossier ajouté plus tard au projet reste dehors tant qu'il n'est pas
+# inscrit ici, dans le Dockerfile et dans tools/lib/site.mjs.
+*
+!index.html
+!css
+!js
+!data
+!assets
+!vendor
+!docker
+
+# Rapport de construction du modèle (1,5 Mo) : l'application ne le lit pas
+assets/models/corps/rapport.json

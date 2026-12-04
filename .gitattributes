@@ -1,0 +1,13 @@
+# Fins de ligne : LF dans le dépôt comme dans le dossier de travail, sur tous les
+# systèmes. Sans cette règle, un git réglé comme l'installeur de Windows le
+# propose (core.autocrlf) réécrit chaque fichier texte en CRLF quand il le
+# récupère, et le signale par un avertissement à chaque « git add ».
+* text=auto eol=lf
+
+# L'interpréteur de commandes de Windows attend ses propres fins de ligne.
+*.bat text eol=crlf
+
+# Fichiers binaires : jamais convertis, jamais comparés ligne à ligne.
+*.glb binary
+*.fbx binary
+*.woff2 binary

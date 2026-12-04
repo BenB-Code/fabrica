@@ -1,0 +1,55 @@
+# Ce que le dépôt ne garde pas. Chaque entrée dit pourquoi, et comment retrouver
+# ce qu'elle écarte.
+
+# ── Dépendances ──────────────────────────────────────────────────────────────
+# 30 Mo d'outils pour construire le modèle, lancer les tests et recopier les
+# bibliothèques : « npm install » les remet. L'application ne s'en sert pas :
+# ce qu'elle charge est dans vendor/.
+node_modules/
+
+# ── Sources brutes de Z-Anatomy ──────────────────────────────────────────────
+# Modèles FBX (232 Mo, dont deux fichiers de plus de 50 Mo) et table de noms :
+# « npm run fetch:sources » les retélécharge.
+sources/z-anatomy-fbx/*.fbx
+sources/z-anatomy-textes/
+# Inventaire des FBX, recalculé par « npm run index:sources ».
+sources/index/
+# Descriptions (13,6 Mo, 4 764 fichiers) : « npm run fetch:descriptions ».
+sources/z-anatomy-descriptions/
+
+# ── Modèle de la jambe seule, retiré de l'application ────────────────────────
+# 22 Mo de fichiers qui ne servent plus. Le reste de archives/ (code, rapports
+# de construction, notice) est gardé. Pour les mettre quand même dans le dépôt,
+# retirer cette ligne avant le premier commit.
+archives/jambe/assets/models/*.glb
+
+# ── Réglages d'une machine, secrets ──────────────────────────────────────────
+# Le port du conteneur (FABRICA_PORT) se règle dans un fichier .env posé à côté
+# de compose.yaml : il est propre à chaque serveur et n'a pas à voyager.
+.env
+.env.*
+!.env.example
+compose.override.yaml
+compose.override.yml
+# Clés et certificats : jamais dans un dépôt.
+*.pem
+*.key
+
+# ── Outils d'assistance ──────────────────────────────────────────────────────
+# Réglages et journaux de travail de Claude Code, propres au poste.
+.claude/
+.remember/
+
+# ── Système et éditeurs ──────────────────────────────────────────────────────
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+
+# ── Journaux et fichiers de passage ──────────────────────────────────────────
+*.log
+*.tmp
+*.bak

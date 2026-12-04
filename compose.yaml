@@ -1,0 +1,34 @@
+# Fabrica sur un serveur : le site, servi par nginx dans un conteneur.
+#
+#   docker compose up -d --build     construit l'image et démarre (ou met à jour) le conteneur
+#   docker compose ps                état du conteneur : « healthy » quand nginx répond
+#   docker compose logs -f           journal des visites
+#   docker compose down              arrête et retire le conteneur
+#
+# Le conteneur ne reçoit pas les visiteurs lui-même. C'est le serveur frontal du
+# VPS (nginx, Caddy, Traefik, Apache…) qui porte le nom de domaine et le
+# certificat https, et qui lui transmet les demandes.
+services:
+  fabrica:
+    build: .
+    image: fabrica
+    container_name: fabrica
+    restart: unless-stopped
+    ports:
+      # « 127.0.0.1 » : le port n'est ouvert que sur le VPS lui-même, pas sur Internet.
+      # Pour un autre port que 8080 côté VPS : FABRICA_PORT=8090 docker compose up -d
+      - "127.0.0.1:${FABRICA_PORT:-8080}:8080"
+    # Le serveur n'écrit que ses fichiers de travail, dans /tmp, et n'a aucun privilège à acquérir
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    # Sans limite, le journal des visites grossit jusqu'à remplir le disque
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

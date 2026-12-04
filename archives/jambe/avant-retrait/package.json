@@ -1,0 +1,28 @@
+{
+  "name": "fabrica",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Explorateur anatomique 3D interactif : le corps entier, couche par couche, et la jambe droite en détail",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "check": "node tools/check-data.mjs",
+    "check:wiki": "node tools/check-data.mjs --wiki",
+    "audit:glb": "node tools/inspect-glb.mjs assets/models/jambe.glb",
+    "fetch:sources": "node tools/fetch-sources.mjs",
+    "index:sources": "node --max-old-space-size=8192 tools/fbx-index.mjs",
+    "build:model": "node --max-old-space-size=8192 tools/build-model.mjs && node --max-old-space-size=8192 tools/build-model.mjs --brut --out assets/models/jambe-legere.glb",
+    "build:corps": "node --max-old-space-size=8192 tools/build-corps.mjs",
+    "build:noms": "node tools/build-noms.mjs",
+    "vendor": "node tools/vendor.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/sofia-sans": "^5.3.0",
+    "@fontsource-variable/sofia-sans-extra-condensed": "^5.3.0",
+    "meshoptimizer": "^1.3.0",
+    "three": "0.170.0",
+    "three-mesh-bvh": "^0.8.3"
+  },
+  "license": "SEE LICENSE IN README.md"
+}
