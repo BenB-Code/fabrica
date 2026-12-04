@@ -1,0 +1,85 @@
+# Construit l'image Docker du site et la publie dans le registre de GitHub (GHCR).
+#
+# Quand : à chaque envoi sur la branche master, ou à la main depuis l'onglet
+# « Actions » du dépôt (bouton « Run workflow »).
+#
+# Ce qui est publié : ghcr.io/<compte>/<dépôt>, sous deux étiquettes. « latest »
+# est celle que tire le serveur ; « sha-xxxxxxx », du nom du commit, permet de
+# revenir à une version précise.
+#
+# Aucun secret à créer : GitHub fournit à chaque passage un jeton qui ouvre le
+# registre, et qui expire à la fin.
+#
+# Chaque action est désignée par le commit exact de sa version, notée en fin de
+# ligne, et non par une étiquette comme « v4 » : une étiquette peut être
+# déplacée vers un autre code, un commit non. Pour passer à une version plus
+# récente, remplacer le commit et la note par ceux de cette version.
+
+name: Publier l'image
+
+on:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+
+# Si deux envois se suivent de près, le passage le plus ancien est interrompu :
+# sans cela, il pourrait finir après l'autre et remettre l'ancienne version sous
+# « latest ».
+concurrency:
+  group: publier-image
+  cancel-in-progress: true
+
+# Ce que le jeton a le droit de faire, et rien de plus.
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  image:
+    name: Construire et publier
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      # L'image est construite pour les deux familles de processeurs des
+      # serveurs, x86 et ARM : elle démarre sur l'une comme sur l'autre. La
+      # machine de GitHub est en x86 ; QEMU lui fait exécuter la partie ARM.
+      - name: Préparer la construction pour x86 et ARM
+        uses: docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1 # v4.4.0
+
+      - name: Préparer l'outil de construction
+        uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+
+      - name: Ouvrir le registre
+        uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      # Le nom de l'image vient de celui du dépôt, passé en minuscules comme le
+      # registre l'exige.
+      - name: Nommer l'image
+        id: nom
+        uses: docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6.2.0
+        with:
+          images: ghcr.io/${{ github.repository }}
+          tags: |
+            type=raw,value=latest
+            type=sha
+
+      # « context: . » : la construction part des fichiers récupérés plus haut, et
+      # .dockerignore s'y applique, comme pour un « docker build . » lancé à la
+      # main.
+      - name: Construire et publier
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: .
+          platforms: linux/amd64,linux/arm64
+          push: true
+          tags: ${{ steps.nom.outputs.tags }}
+          labels: ${{ steps.nom.outputs.labels }}

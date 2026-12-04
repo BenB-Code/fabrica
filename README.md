@@ -239,6 +239,7 @@ vendor/                 three.js, three-mesh-bvh, polices (copies locales)
 tools/                  serveur local, construction et contrôle du modèle, des noms et des descriptions
 tests/                  tests automatisés
 Dockerfile, .dockerignore, compose.yaml, docker/      image du site
+.github/workflows/      publication de l'image dans le registre de GitHub, à chaque envoi
 demarrer.bat            lance le serveur local sous Windows
 .gitignore              ce que le dépôt ne garde pas, et pourquoi
 .gitattributes          fins de ligne et fichiers binaires
@@ -315,6 +316,7 @@ docker run -d --name fabrica --restart unless-stopped \
 ```
 
 - **L'image** part de `nginx/nginx-unprivileged` : nginx sans droits d'administrateur. Elle ne contient que ce qui est publié, plus une copie compressée de chaque fichier qui y gagne, préparée à la construction : nginx ne compresse rien à la volée. Elle pèse environ 65 Mo de site, en plus de nginx. Elle peut aussi être construite ailleurs et publiée dans un registre : le serveur n'a alors besoin que de `docker pull` et de la commande `docker run`.
+- **La publication automatique.** `.github/workflows/publier-image.yml` construit l'image sur les machines de GitHub à chaque envoi sur `master`, et la publie dans son registre : `ghcr.io/<compte>/<dépôt>:latest`, plus une étiquette `sha-xxxxxxx` par commit, pour revenir à une version précise. Elle est construite pour les processeurs x86 et ARM. Il n'y a aucun secret à créer. Le paquet naît privé : le serveur doit s'être connecté au registre (`docker login ghcr.io`, avec un jeton qui a le droit `read:packages`), ou le paquet doit être rendu public dans ses réglages, ce qui ne se défait pas. Le bouton « Run workflow » de l'onglet « Actions » relance la construction sans nouvel envoi : c'est aussi le moyen de prendre les correctifs de nginx.
 - **Le port.** Dans le conteneur, nginx écoute sur le port **8080**, pas sur le 80 : c'est le réglage de l'image `nginx-unprivileged`, faite pour tourner sans droits d'administrateur. Dans `-p 127.0.0.1:8080:8080`, le second nombre est donc toujours 8080 ; le premier est le port choisi sur le serveur. S'il est déjà pris : `FABRICA_PORT=8090 docker compose up -d`, ou une ligne `FABRICA_PORT=8090` dans un fichier `.env` posé à côté de `compose.yaml` (le dépôt ne le garde pas).
 - **Le contrôle de santé** est dans l'image : il interroge l'adresse `/sante`. Inutile d'en déclarer un autre au lancement.
 - **Le conteneur** tourne avec un système de fichiers en lecture seule, sans aucun privilège, et son journal est plafonné à 30 Mo.
@@ -330,6 +332,8 @@ docker run -d --name fabrica --restart unless-stopped \
 > - La commande de compression du `Dockerfile` a été lancée telle quelle sur une copie du site : 84 copies produites, toutes identiques à leur original une fois décompressées.
 > - Les particularités de l'image de départ (port, utilisateur, dossiers où nginx écrit, modules présents, outils du système) ont été vérifiées dans ses sources.
 > - Une relecture indépendante des quatre fichiers n'a relevé aucun défaut.
+>
+> Le workflow de publication n'a pas tourné non plus : son premier passage sera aussi la première construction de l'image.
 >
 > Si le conteneur redémarrait en boucle en se plaignant d'un système de fichiers en lecture seule, retirer `read_only` et `tmpfs` de `compose.yaml` (ou `--read-only` et `--tmpfs` de la commande) le ferait démarrer : ce sont les deux réglages les moins sûrs tant que l'image n'a pas tourné.
 
